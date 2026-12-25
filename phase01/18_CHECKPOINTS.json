@@ -1,0 +1,153 @@
+[
+  {
+    "checkpoint_id": "CP-01",
+    "timestamp_utc": "2026-12-25T11:40:43Z",
+    "timestamp_local": "2026-12-25 15:10 +0330",
+    "elapsed_minutes": 13,
+    "remaining_window_minutes": 147,
+    "weekly_usage_percent_used": 39.5,
+    "weekly_usage_percent_remaining": 60.5,
+    "reset_local": "2026-12-25 18:04 +0330",
+    "agents_completed": [
+      "AGENT-01",
+      "AGENT-03",
+      "AGENT-07",
+      "AGENT-09",
+      "AGENT-10"
+    ],
+    "agents_running": [
+      "AGENT-02",
+      "AGENT-04",
+      "AGENT-05",
+      "AGENT-06",
+      "AGENT-08"
+    ],
+    "raw_source_records_on_disk": 176,
+    "raw_formulation_spec_records_on_disk": 95,
+    "handoffs_on_disk": 22,
+    "by_class_raw": {
+      "A1_DIRECT_MANUFACTURING": 58,
+      "A2_DIRECT_PERFORMANCE": 45,
+      "B1_SUPPORTING_MATERIAL": 27,
+      "B2_SUPPORTING_PROCESS": 16,
+      "C_ADJACENT_TRANSFER": 30,
+      "U_UNCERTAIN": 0,
+      "X_IRRELEVANT": 0
+    },
+    "remaining_gaps": [
+      "Waiting on Round-1 completion from Agents 02, 04, 05, 06, 08",
+      "Direct Google Patents PDF URLs for Agent-01",
+      "INFACON XVI/XVII and SAIMM/SciELO SA coverage",
+      "ECA vs GCA vs CPC wettability & binder demand quantitative data",
+      "17 CN patent handoffs from Agent-01 to be processed by Agent-02 in Round 2"
+    ]
+  },
+  {
+    "checkpoint_id": "CP-02",
+    "timestamp_utc": "2026-12-25T11:51:42Z",
+    "timestamp_local": "2026-12-25 15:21 +0330",
+    "elapsed_minutes": 24,
+    "remaining_window_minutes": 136,
+    "weekly_usage_percent_used": 41.6,
+    "weekly_usage_percent_remaining": 58.4,
+    "reset_local": "2026-12-25 18:04 +0330",
+    "phase": "Round 1 Complete (10/10 agents)",
+    "raw_source_records": 279,
+    "unique_sources": 261,
+    "duplicate_observations": 18,
+    "unique_verified_dois": 49,
+    "accessible_pdf_links": 87,
+    "by_class_unique": {
+      "A1_DIRECT_MANUFACTURING": 91,
+      "A2_DIRECT_PERFORMANCE": 65,
+      "B2_SUPPORTING_PROCESS": 21,
+      "C_ADJACENT_TRANSFER": 45,
+      "B1_SUPPORTING_MATERIAL": 36,
+      "U_UNCERTAIN": 3
+    },
+    "by_verif_unique": {
+      "FULL_TEXT_REVIEWED": 176,
+      "ABSTRACT_REVIEWED": 74,
+      "METADATA_VERIFIED": 9,
+      "SEARCH_RESULT_ONLY": 2
+    },
+    "next_action": "Launching Round-2 targeted gap-filling passes across 8 specialist agents"
+  },
+  {
+    "checkpoint_id": "CP-03",
+    "timestamp_utc": "2026-12-25T12:18:56Z",
+    "elapsed_minutes": 51,
+    "remaining_window_minutes": 109,
+    "allowance_used_pct": 44.9,
+    "allowance_remaining_pct": 55.1,
+    "completed_rounds": "Round 1 (10/10) + Round 2 (8/8: Agents 01,02,04,05,06,07,08,09)",
+    "raw_total_records": 478,
+    "unique_sources": 435,
+    "duplicates_removed": 43,
+    "relevance_counts": {
+      "A1_DIRECT_MANUFACTURING": 123,
+      "A2_DIRECT_PERFORMANCE": 115,
+      "B1_SUPPORTING_MATERIAL": 73,
+      "B2_SUPPORTING_PROCESS": 47,
+      "C_ADJACENT_TRANSFER": 74,
+      "U_UNCERTAIN": 3,
+      "X_IRRELEVANT": 0
+    },
+    "verification_counts": {
+      "FULL_TEXT_REVIEWED": 289,
+      "ABSTRACT_REVIEWED": 108,
+      "METADATA_VERIFIED": 36,
+      "SEARCH_RESULT_ONLY": 2
+    },
+    "unique_verified_dois": 86,
+    "unique_patent_numbers": 120,
+    "direct_pdf_links": 142,
+    "formulation_and_spec_rows": 270,
+    "remaining_research_gaps": [
+      "Agent-03 Round 2: Peer-reviewed experimental formulation studies (anthracite/petcoke ratios, PSD optimization, 900-1000 C lab Soderberg baking matrices)",
+      "Agent-10 Round 2: Additional original paste manufacturer TDS (Ferroglobe, Rheinfelden, Tokai, Graphite India, HEG, Rain Carbon) & complete production-line equipment OEMs",
+      "Agent-01 Round 3: Additional non-Chinese patents (US/EP/WO/JP/NO/ZA/IN/BR/DE) on anthracite+petcoke blends, PAH-free binders, continuous kneading/forming",
+      "Agent-02 Round 3: Additional granted Chinese invention patents (CN...B) with full worked-example tables on closed-furnace ECA+CPC pastes"
+    ]
+  },
+  {
+    "checkpoint_id": "CP-04-FINAL",
+    "timestamp_utc": "2026-12-25T12:43:49Z",
+    "elapsed_minutes": 76,
+    "allowance_used_pct": 46.1,
+    "allowance_remaining_pct": 53.9,
+    "completed_rounds": "All 10 specialists completed R1+R2 (20/20 runs); 2 R3 patent runs stopped after stalling",
+    "raw_total_records": 529,
+    "unique_sources": 472,
+    "duplicates_removed": 57,
+    "relevance_counts": {
+      "A1_DIRECT_MANUFACTURING": 139,
+      "A2_DIRECT_PERFORMANCE": 121,
+      "B1_SUPPORTING_MATERIAL": 74,
+      "B2_SUPPORTING_PROCESS": 51,
+      "C_ADJACENT_TRANSFER": 84,
+      "U_UNCERTAIN": 3,
+      "X_IRRELEVANT": 0
+    },
+    "verification_counts": {
+      "FULL_TEXT_REVIEWED": 318,
+      "ABSTRACT_REVIEWED": 118,
+      "METADATA_VERIFIED": 34,
+      "SEARCH_RESULT_ONLY": 2
+    },
+    "unique_verified_dois": 98,
+    "unique_patent_records": 120,
+    "unique_patent_families": 120,
+    "direct_pdf_links": 159,
+    "formulation_and_spec_rows": 297,
+    "docs_with_formulations": 117,
+    "docs_with_experimental_data": 292,
+    "docs_with_measured_properties": 377,
+    "theses_count": 34,
+    "conference_papers_count": 65,
+    "material_science_count": 99,
+    "binder_rheology_count": 180,
+    "manufacturers_equipment_count": 97,
+    "uncertain_or_unverified_count": 5
+  }
+]
