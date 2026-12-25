@@ -1,0 +1,40 @@
+{
+  "timestamp_tehran": "2026-12-25T16:57:05+03:30",
+  "status": "WAVE2_COMPLETED",
+  "stage": "Wave 2 Gap Expansion complete, audited, and SHA256-verified",
+  "completed_batches": [
+    "wave1_complete",
+    "wave2_search_1",
+    "wave2_search_2",
+    "wave2_search_3",
+    "wave2_pdf_extraction_21_total",
+    "wave2_append_and_integrity_audit"
+  ],
+  "record_counts": {
+    "BOT07_EQUIPMENT_DATABASE": {
+      "wave1": 36,
+      "wave2_added": 14,
+      "total": 50
+    },
+    "BOT07_PRODUCTION_LINES": {
+      "wave1": 18,
+      "wave2_added": 5,
+      "total": 23
+    },
+    "BOT07_INDUSTRIAL_CASES": {
+      "wave1": 14,
+      "wave2_added": 6,
+      "total": 20
+    },
+    "pdfs_downloaded": {
+      "wave1": 16,
+      "wave2_added": 5,
+      "total": 21
+    }
+  },
+  "integrity_audit": {
+    "banned_b2b": 0,
+    "missing_url": 0,
+    "wave1_rows_preserved": true
+  }
+}
