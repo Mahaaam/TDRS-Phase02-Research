@@ -1,0 +1,74 @@
+[
+  {
+    "pub": "CN109824299B",
+    "title": "一种制备棕刚玉的电极材料",
+    "date": "2021-06-25",
+    "themes": [
+      "C_ModCoalPitch"
+    ]
+  },
+  {
+    "pub": "CN102355759B",
+    "title": "铁合金冶炼专用炭电极及其制备方法",
+    "date": "2013-02-20",
+    "themes": [
+      "B_SiMn_FeCr",
+      "B_AntiBreak",
+      "B_Eco_LowPAH"
+    ]
+  },
+  {
+    "pub": "CN102101664B",
+    "title": "高强高石墨质炭电极及其制备方法",
+    "date": "2013-02-13",
+    "themes": [
+      "B_SiMn_FeCr",
+      "B_AntiBreak"
+    ]
+  },
+  {
+    "pub": "CN101983002B",
+    "title": "钛渣冶炼专用炭电极及其制备方法",
+    "date": "2012-01-25",
+    "themes": [
+      "B_AntiBreak",
+      "B_Eco_LowPAH"
+    ]
+  },
+  {
+    "pub": "CN113737224B",
+    "title": "一种新型连续阳极铝电解槽用阳极及其糊料",
+    "date": "2023-01-20",
+    "themes": [
+      "B_Soderberg_Anode"
+    ]
+  },
+  {
+    "pub": "CN115011130B",
+    "title": "一种改质煤沥青及其制备方法和应用",
+    "date": "2023-06-27",
+    "themes": [
+      "B_Soderberg_Anode"
+    ]
+  },
+  {
+    "pub": "CN102887503B",
+    "title": "一种降低煤沥青含量生产炭素制品的方法",
+    "date": "2014-08-13",
+    "themes": [
+      "A_Pitch_UCS_p0",
+      "A_CPC_Pitch",
+      "B_Soderberg_Anode"
+    ]
+  },
+  {
+    "pub": "CN101774566B",
+    "title": "一种炭素电极工艺配方及炭素电极生产方法",
+    "date": "2013-01-23",
+    "themes": [
+      "A_Anth_Res_p0",
+      "B_SiMn_FeCr",
+      "B_Eco_LowPAH"
+    ]
+  }
+]
