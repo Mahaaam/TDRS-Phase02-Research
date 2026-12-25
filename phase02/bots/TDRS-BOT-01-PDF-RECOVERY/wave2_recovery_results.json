@@ -1,0 +1,223 @@
+{
+  "timestamp": "2026-12-25T16:51:52+0330",
+  "attempted": 30,
+  "recovered_count": 11,
+  "still_failed_count": 19,
+  "recovered": {
+    "A03-039": {
+      "record_id": "A03-039",
+      "recovered_url": "http://web.archive.org/web/20201108163329id_/https://link.springer.com/content/pdf/10.1007/s11663-020-01890-0.pdf",
+      "filename": "A03-039_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A03-039_wave2.pdf",
+      "bytes": 372933,
+      "sha256": "fa9a1b1e5593732fccf576511de3b6eaee1b0400fd05099304f385ec10c3bfd7",
+      "pages": 5
+    },
+    "A05-011": {
+      "record_id": "A05-011",
+      "recovered_url": "https://ipolytech.elpub.ru/jour/article/download/686/591",
+      "filename": "A05-011_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-011_wave2.pdf",
+      "bytes": 730210,
+      "sha256": "e51e671b26371eeea66a9440379bf56c27fc3ffa724529301abfc8bef088ce5e",
+      "pages": 13
+    },
+    "A05-017": {
+      "record_id": "A05-017",
+      "recovered_url": "https://chemintech.ru/en/storage/download/230239",
+      "filename": "A05-017_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-017_wave2.pdf",
+      "bytes": 240838,
+      "sha256": "79645753ca4ffb9e67b1a96c245fa2b4ce16726bca012afd991c05f83dc28731",
+      "pages": 8
+    },
+    "A05-018": {
+      "record_id": "A05-018",
+      "recovered_url": "https://doi.org/10.37614/2949-1215.2024.15.1.035",
+      "filename": "A05-018_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-018_wave2.pdf",
+      "bytes": 1069033,
+      "sha256": "a14baa34c3df7916cb406f0e506863f18ae7ef14c6c4e0e325111105fd2c47ff",
+      "pages": 7
+    },
+    "A05-025": {
+      "record_id": "A05-025",
+      "recovered_url": "https://ipolytech.elpub.ru/jour/article/download/966/734",
+      "filename": "A05-025_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-025_wave2.pdf",
+      "bytes": 5970779,
+      "sha256": "e52bb83e65e65f7a2b18b96249eef4b628a136c71b4b53f8a1a2f5ad7d15b060",
+      "pages": 13
+    },
+    "A05-041": {
+      "record_id": "A05-041",
+      "recovered_url": "https://zenodo.org/api/records/10081962/files/Sciences%20of%20Europe%20No%20128%20(2023)-95-99.pdf/content",
+      "filename": "A05-041_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-041_wave2.pdf",
+      "bytes": 365870,
+      "sha256": "2635f6f50e0b25b8f1234c7b85038f6fbee80667d1b20f22ba0cbf9070d4742f",
+      "pages": 5
+    },
+    "A05-043": {
+      "record_id": "A05-043",
+      "recovered_url": "https://www.ugolinfo.ru/artpdf/RU2404027.pdf",
+      "filename": "A05-043_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-043_wave2.pdf",
+      "bytes": 3606842,
+      "sha256": "ea0408fdbdaa3656de0bd6d0ee6bba1437edb83dd7de5536b6beb25a86d249c9",
+      "pages": 4
+    },
+    "A05-045": {
+      "record_id": "A05-045",
+      "recovered_url": "https://www.mdpi.com/2076-3417/13/8/5162/pdf?version=1682037967",
+      "filename": "A05-045_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-045_wave2.pdf",
+      "bytes": 4039025,
+      "sha256": "749e3d9b576139767301474a2fa2f102bc41613694f4fc6fbed43fd1aa2a4c60",
+      "pages": 14
+    },
+    "A05-046": {
+      "record_id": "A05-046",
+      "recovered_url": "https://dspace.vsb.cz/bitstream/10084/101826/1/SVA028_FMMI_P2106_2109V037_2014.pdf",
+      "filename": "A05-046_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A05-046_wave2.pdf",
+      "bytes": 5867933,
+      "sha256": "eb3b050fb0cb9e9ad1bed1502afd4f335273c75b1b7cb7ade7ce921050d51ec0",
+      "pages": 92
+    },
+    "A06-021": {
+      "record_id": "A06-021",
+      "recovered_url": "http://web.archive.org/web/20261018220631id_/https://constellation.uqac.ca/id/eprint/4058/1/Lu_uqac_0862N_10244.pdf",
+      "filename": "A06-021_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A06-021_wave2.pdf",
+      "bytes": 10177090,
+      "sha256": "bee5d46ce7e0fdec208252959254987cb1e55d7636e29bf1ec0d48fda25e35f0",
+      "pages": 221
+    },
+    "A08-046": {
+      "record_id": "A08-046",
+      "recovered_url": "http://web.archive.org/web/20190508025439id_/https://www.jstage.jst.go.jp/article/tanso/2015/267/2015_15501/_pdf",
+      "filename": "A08-046_wave2.pdf",
+      "local_path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/downloads_wave2/A08-046_wave2.pdf",
+      "bytes": 1349702,
+      "sha256": "c683b80a07067de5c2f181f74a83e616cbe6655289c05412c1a071f362ed5164",
+      "pages": 7
+    }
+  },
+  "still_failed": {
+    "A03-011": {
+      "record_id": "A03-011",
+      "original_failure": "HTTP_503",
+      "tried_candidates": 1,
+      "last_reason": "HTTP_503"
+    },
+    "A04-011": {
+      "record_id": "A04-011",
+      "original_failure": "CURL_ERR:curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received",
+      "tried_candidates": 0,
+      "last_reason": "CURL_ERR:curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
+    },
+    "A05-012": {
+      "record_id": "A05-012",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-013": {
+      "record_id": "A05-013",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-014": {
+      "record_id": "A05-014",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-015": {
+      "record_id": "A05-015",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-016": {
+      "record_id": "A05-016",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-019": {
+      "record_id": "A05-019",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-026": {
+      "record_id": "A05-026",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-027": {
+      "record_id": "A05-027",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-034": {
+      "record_id": "A05-034",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-036": {
+      "record_id": "A05-036",
+      "original_failure": "CURL_ERR:curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received",
+      "tried_candidates": 0,
+      "last_reason": "CURL_ERR:curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
+    },
+    "A05-040": {
+      "record_id": "A05-040",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-042": {
+      "record_id": "A05-042",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 1,
+      "last_reason": "ERR:HTTPSConnectionPool(host='journals.kuzstu.ru', port=443): Ma"
+    },
+    "A05-044": {
+      "record_id": "A05-044",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-047": {
+      "record_id": "A05-047",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A05-048": {
+      "record_id": "A05-048",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 0,
+      "last_reason": "HTTP_403"
+    },
+    "A06-011": {
+      "record_id": "A06-011",
+      "original_failure": "HTTP_403",
+      "tried_candidates": 4,
+      "last_reason": "PDFINFO_FAIL"
+    },
+    "A09-005": {
+      "record_id": "A09-005",
+      "original_failure": "HTML_PAGE_NOT_PDF",
+      "tried_candidates": 0,
+      "last_reason": "HTML_PAGE_NOT_PDF"
+    }
+  }
+}

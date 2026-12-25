@@ -1,0 +1,270 @@
+{
+  "bot_id": "TDRS-BOT-01-PDF-RECOVERY",
+  "updated_at": "2026-12-25T16:54:11+0330",
+  "stage": "WAVE2_COMPLETE",
+  "summary": {
+    "grand_total_unique_validated_pdfs": 185,
+    "wave1_baseline_unique": 153,
+    "wave2_oa_recovered_verified": 8,
+    "wave2_oa_new_unique": 8,
+    "phase02_sibling_bots_scanned": 32,
+    "phase02_sibling_bots_new_unique": 24,
+    "phase02_sibling_bots_deduped": 4,
+    "phase02_sibling_bots_rejected": 4,
+    "csv_recovered_total": 137,
+    "csv_total_rows": 159,
+    "csv_failed": 22,
+    "deliverable_20mb_chat_zips_count": 19,
+    "deliverable_20mb_chat_zips_mb": 367.16,
+    "oversized_single_pdfs_count": 2,
+    "total_all_zips_mb": 426.59
+  },
+  "manifest": {
+    "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/BOT01_PDF_MANIFEST.csv",
+    "rows": 211,
+    "sha256": "8d41163a31d7afbb9da723cc8e04ef09380348e3a54bc1827bb8881e4a28905b"
+  },
+  "deliverable_20mb_archives": [
+    {
+      "name": "TDRS_PDF_CHAT_01.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_01.zip",
+      "pdf_count": 4,
+      "raw_bytes": 23256393,
+      "zip_bytes": 20331135,
+      "zip_sha256": "0a5fd9bf9ec2a0d7cf55f03f5d2f6e1e19ad3bce16e436c1d75fb47f967555c8",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_02.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_02.zip",
+      "pdf_count": 3,
+      "raw_bytes": 21368309,
+      "zip_bytes": 20317425,
+      "zip_sha256": "a69c080f4655ee69fb2d73bbab8123ed969de369542646d6d71bb8aa053d6f64",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_03.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_03.zip",
+      "pdf_count": 4,
+      "raw_bytes": 21920445,
+      "zip_bytes": 20327053,
+      "zip_sha256": "19be4aa298fc4f3ac2a06bddc79e85f7263a8d8c9dc3c149c63f354ef26d20ac",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_04.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_04.zip",
+      "pdf_count": 4,
+      "raw_bytes": 21337664,
+      "zip_bytes": 20328023,
+      "zip_sha256": "cc535885fd1ad158e7d5e7668e2c94f8475fc240aa69f3c02e4cc2717166c6c3",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_05.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_05.zip",
+      "pdf_count": 4,
+      "raw_bytes": 22265753,
+      "zip_bytes": 20329951,
+      "zip_sha256": "a21cca81ac82f1fdc336011d20a7f717d15b4d297092b34c70073844d5179634",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_06.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_06.zip",
+      "pdf_count": 7,
+      "raw_bytes": 21497795,
+      "zip_bytes": 20313687,
+      "zip_sha256": "7ac25d526ac09063c92714616fc7e96460ec1f55b9104be3b8d76336e89bfb62",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_07.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_07.zip",
+      "pdf_count": 4,
+      "raw_bytes": 23001424,
+      "zip_bytes": 20318598,
+      "zip_sha256": "e50c2c4e90cf30201731f99f217291b4a44ce73e4a7322d687a5ca316f93e417",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_08.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_08.zip",
+      "pdf_count": 4,
+      "raw_bytes": 21878432,
+      "zip_bytes": 20319563,
+      "zip_sha256": "de08ce677885c6d9e12a58ac4c7fdca0be4760094242b978e8126fd39f3def0e",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_09.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_09.zip",
+      "pdf_count": 3,
+      "raw_bytes": 22582688,
+      "zip_bytes": 20210308,
+      "zip_sha256": "0bca9459898d4d70ba2fcba24c703ff4e43d24105d927e7998b5cf1c768dc0dc",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_10.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_10.zip",
+      "pdf_count": 4,
+      "raw_bytes": 21616114,
+      "zip_bytes": 20325651,
+      "zip_sha256": "43f9a257f2d3c79d8e62d8a2b114f6a5bd70d09e48475ec1f126eb914a1f010c",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_11.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_11.zip",
+      "pdf_count": 5,
+      "raw_bytes": 21533787,
+      "zip_bytes": 20301239,
+      "zip_sha256": "1c83accbd86ae1f8597d35415ef69203927de22bd199abcef9a6590c967cb151",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_12.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_12.zip",
+      "pdf_count": 5,
+      "raw_bytes": 21426254,
+      "zip_bytes": 20328491,
+      "zip_sha256": "6e34cca7127dcf9a66d9b629c46dea01e28f64164c03684d86664477bc4d4c27",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_13.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_13.zip",
+      "pdf_count": 6,
+      "raw_bytes": 22501916,
+      "zip_bytes": 20201631,
+      "zip_sha256": "09b4f6af4c78552a3b30f41f0f37e8374b8750cbf3f17b29e0d86ae7d77f403c",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_14.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_14.zip",
+      "pdf_count": 7,
+      "raw_bytes": 21857406,
+      "zip_bytes": 20305737,
+      "zip_sha256": "4a8d379fc13aa2b6212a6ef15257ae18967f9666ae1de3c8ec7464c4eaccc835",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_15.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_15.zip",
+      "pdf_count": 8,
+      "raw_bytes": 26250073,
+      "zip_bytes": 20260613,
+      "zip_sha256": "70463c748bf17a5ab9735f7ccadaf8075e7a971b42aefaaab6e21ede1e965030",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_16.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_16.zip",
+      "pdf_count": 11,
+      "raw_bytes": 22862327,
+      "zip_bytes": 20282041,
+      "zip_sha256": "da71cf8d93616aa5aedea08d65c8e5a2b3c7c575ab54591630ceafc4e5526797",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_17.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_17.zip",
+      "pdf_count": 16,
+      "raw_bytes": 21788330,
+      "zip_bytes": 20323835,
+      "zip_sha256": "b272fa18c000d11e4112ebec5dcd4ad8841a81d80acffa0d4fad3bef1774bbd1",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_18.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_18.zip",
+      "pdf_count": 28,
+      "raw_bytes": 22379297,
+      "zip_bytes": 20325784,
+      "zip_sha256": "22829c26a486a008c901997d42183f337c673af0b0cec4b65b371cb76d9685c2",
+      "testzip_ok": true
+    },
+    {
+      "name": "TDRS_PDF_CHAT_19.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_CHAT_19.zip",
+      "pdf_count": 56,
+      "raw_bytes": 24690230,
+      "zip_bytes": 19541250,
+      "zip_sha256": "d61209f1c772192cf0119c49d82e2e1aa5278bff94fa148b3e9963e382142652",
+      "testzip_ok": true
+    }
+  ],
+  "oversized_single_pdfs": [
+    {
+      "name": "TDRS_PDF_LARGE_LOUHI.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_LOUHI.zip",
+      "pdf_count": 1,
+      "raw_bytes": 47251269,
+      "zip_bytes": 32911192,
+      "zip_sha256": "e84aa344945d0443441ebff06beeca4e64873ed18175b6afb064300d2ce835e6",
+      "testzip_ok": true,
+      "split_chunks": [
+        {
+          "name": "TDRS_PDF_LARGE_LOUHI.zip.part01",
+          "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_LOUHI.zip.part01",
+          "bytes": 17825792,
+          "sha256": "c043ebb64fad136821610c3ebe0d8d1f7d1d81aff0de2a0bd7e3d9b647c15578"
+        },
+        {
+          "name": "TDRS_PDF_LARGE_LOUHI.zip.part02",
+          "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_LOUHI.zip.part02",
+          "bytes": 15085400,
+          "sha256": "7f4dbefc4ff504ccbe29f5a5e85441098ff69c91c9639932842433e020e2eb29"
+        }
+      ]
+    },
+    {
+      "name": "TDRS_PDF_LARGE_SKJELDESTAD.zip",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_SKJELDESTAD.zip",
+      "pdf_count": 1,
+      "raw_bytes": 31197506,
+      "zip_bytes": 29407199,
+      "zip_sha256": "92cf63e93fd60280bb6cc05cc769326c999faa9d5b4e9b81f7f6e1ffa2a0ba7a",
+      "testzip_ok": true,
+      "split_chunks": [
+        {
+          "name": "TDRS_PDF_LARGE_SKJELDESTAD.zip.part01",
+          "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_SKJELDESTAD.zip.part01",
+          "bytes": 17825792,
+          "sha256": "4a96e52e34b7dbcbea32bc41378227b885ca78e8b0fa9b9062684c86d7dfae71"
+        },
+        {
+          "name": "TDRS_PDF_LARGE_SKJELDESTAD.zip.part02",
+          "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/deliverable_20mb/TDRS_PDF_LARGE_SKJELDESTAD.zip.part02",
+          "bytes": 11581407,
+          "sha256": "65bd64e25a9addef3863d0fc4d082c1df92ecb6632914724e9b5adc124b791e9"
+        }
+      ]
+    }
+  ],
+  "sibling_rejected": [
+    {
+      "bot": "TDRS-BOT-04-FORMULATION",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/pdfs/InfaconI_107-Coetzee.pdf",
+      "reason": "HTML_OR_XML"
+    },
+    {
+      "bot": "TDRS-BOT-04-FORMULATION",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/pdfs/InfaconX_058.pdf",
+      "reason": "HTML_OR_XML"
+    },
+    {
+      "bot": "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/pdfs/china_wuhai_calciner_eia_2026.pdf",
+      "reason": "PDFINFO_FAIL"
+    },
+    {
+      "bot": "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/pdfs/china_wuhai_sunshine_200kt_eia_2024.pdf",
+      "reason": "PDFINFO_FAIL"
+    }
+  ]
+}

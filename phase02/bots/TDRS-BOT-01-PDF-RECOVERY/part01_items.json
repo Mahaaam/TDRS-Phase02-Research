@@ -1,0 +1,576 @@
+{
+  "archive": "TDRS_PDF_PART_01.zip",
+  "zip_bytes": 30483655,
+  "zip_sha256": "4229d16fff41d7b33a80b78ec4b6473143f2ba88eaf5ca8ed877df8ba2d2a15e",
+  "pdf_count": 63,
+  "raw_bytes": 32823457,
+  "items": [
+    {
+      "source_path": "/workspace/agent10_r2/Elpa-50plus.pdf",
+      "filename": "Elpa-50plus.pdf",
+      "bytes": 19654,
+      "sha256": "edd581fe1b5f96f8de842b689778d709f915e41b9d26ee1bca4ec8c318572bc1",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Elpa-50plus.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Anthracite.pdf",
+      "filename": "Anthracite.pdf",
+      "bytes": 19931,
+      "sha256": "2bca8fc2312b99fcdaad683a964248e1f2d622c32820e15652757edfc4ae1ef6",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Anthracite.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Anthracite-Premium.pdf",
+      "filename": "Anthracite-Premium.pdf",
+      "bytes": 20110,
+      "sha256": "40c6086b1c83d29a1bfd916fb6ef0516db80c662cbe8d33d900a9d80448cc609",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Anthracite-Premium.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Elpa-30.pdf",
+      "filename": "Elpa-30.pdf",
+      "bytes": 23081,
+      "sha256": "291b6d269dbc3ddb30ec7f53e657c4de4283eaeca8a2d998296d7e72fbe23094",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Elpa-30.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconIII_contents.pdf",
+      "filename": "InfaconIII_contents.pdf",
+      "bytes": 23468,
+      "sha256": "6c51ab3d340cf8cd84bc0bb3fdca4ed4e44091231e60e35fc3db75483b67a50a",
+      "pages": 3,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconIII_contents.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Spez.-Elpa-30-L-Eco.pdf",
+      "filename": "Spez.-Elpa-30-L-Eco.pdf",
+      "bytes": 27030,
+      "sha256": "38643b78d3afd9e68ed8a77abcda2ea3edd5448ca70892029cf9ba032d186726",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Spez.-Elpa-30-L-Eco.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Elpa-30L.pdf",
+      "filename": "Elpa-30L.pdf",
+      "bytes": 29487,
+      "sha256": "0713d7ff439328620fe6a76a200de0ebfab6678fff99b632c322099c4963885c",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Elpa-30L.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Elpa-50b.pdf",
+      "filename": "Elpa-50b.pdf",
+      "bytes": 29583,
+      "sha256": "30e7b62094e6a6b6898c85aff2f76988e1155e7e23136e1c5fbac2de608fde31",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Elpa-50b.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Elpa-50L.pdf",
+      "filename": "Elpa-50L.pdf",
+      "bytes": 29590,
+      "sha256": "175d441349afdca1c5a0dc81855f9ede18164da47e4a29c83ec930e6e8c075ee",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Elpa-50L.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Overview.pdf",
+      "filename": "Overview.pdf",
+      "bytes": 45937,
+      "sha256": "808b71df863ece7e85dc8af6c06a8ce74fd6fc88e26ef9e214c9cbe72b1daaf1",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Overview.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconIX_462-Electrodes-Refractory.pdf",
+      "filename": "InfaconIX_462-Electrodes-Refractory.pdf",
+      "bytes": 103645,
+      "sha256": "b1d41780b3996212c224a07dd02b726740d1bbdb883c06a50a299f5509d61a63",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconIX_462-Electrodes-Refractory.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent08_pdfs/psu_1985_coke.pdf",
+      "filename": "psu_1985_coke.pdf",
+      "bytes": 211075,
+      "sha256": "20c5c4dda5c9b599ea703494e63ad4602ef9d076afd889aa34bfd1ad6e46b65e",
+      "pages": 2,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "psu_1985_coke.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/tmp_pdfs_a06/ox_a078.pdf",
+      "filename": "ox_a078.pdf",
+      "bytes": 222272,
+      "sha256": "e71322c30fd4b844a11dcb4e01b73dbdeb94e175462950460cbb3baee04740a7",
+      "pages": 32,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "ox_a078.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf11_lindstad.pdf",
+      "filename": "inf11_lindstad.pdf",
+      "bytes": 236836,
+      "sha256": "00c1434aefc7e350c534a4c8e4c5b6049968003cfc10b45eb2cdf191039c1f9f",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf11_lindstad.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_mohanty.pdf",
+      "filename": "inf15_mohanty.pdf",
+      "bytes": 241797,
+      "sha256": "1b34d2cc0201a8a9a4dfe218088fb3f537d42aa366708c199a298310545e917a",
+      "pages": 8,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_mohanty.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Limak-30Si.pdf",
+      "filename": "Limak-30Si.pdf",
+      "bytes": 258689,
+      "sha256": "235e9521a7341f5622260e2dc0e0e01384ecbbebdbd3cac901791112d6c6142e",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Limak-30Si.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Limak-50Si.pdf",
+      "filename": "Limak-50Si.pdf",
+      "bytes": 260322,
+      "sha256": "e22baaf1efd3854077791aad80886cd6fb5851dd300f0de573c1f08afcfa38a3",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Limak-50Si.pdf"
+    },
+    {
+      "source_path": "/workspace/agent10_r2/Spez-30-Si-Eco.pdf",
+      "filename": "Spez-30-Si-Eco.pdf",
+      "bytes": 265214,
+      "sha256": "b6952e39a6002800d791609765cb0848e86fda75595801b691db8435965cf8ed",
+      "pages": 1,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "Spez-30-Si-Eco.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXV_P125-019-Hockaday.pdf",
+      "filename": "InfaconXV_P125-019-Hockaday.pdf",
+      "bytes": 265418,
+      "sha256": "09acd03ac82bdf8cbdf58e6c987e4a373a3341ffa23b93814c99857c13067805",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXV_P125-019-Hockaday.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN110510929A.pdf",
+      "filename": "CN110510929A.pdf",
+      "bytes": 270970,
+      "sha256": "5bba4b1edb769c5627d6517d9a05b2c5275c276e938c97e0e408071d97d321d9",
+      "pages": 8,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN110510929A.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN113658740A.pdf",
+      "filename": "CN113658740A.pdf",
+      "bytes": 300602,
+      "sha256": "ad559326312d0c6941bc49c0ae679b78c4bb336f3267a24e1fab1c344dee557b",
+      "pages": 6,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN113658740A.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_752-Saevarsdottir.pdf",
+      "filename": "InfaconXI_752-Saevarsdottir.pdf",
+      "bytes": 303209,
+      "sha256": "55840df24cb5b0554ff3a3bb77c1b2706b7bd1f511d328ea126e94e2161b9b8c",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXI_752-Saevarsdottir.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/mintek_2018_steenkamp_48mva.pdf",
+      "filename": "mintek_2018_steenkamp_48mva.pdf",
+      "bytes": 313464,
+      "sha256": "1ac175d6e2a21e2c7a5900b6cd7bafd8ef30b86c1b39787c1557e9264f3b98a8",
+      "pages": 13,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "mintek_2018_steenkamp_48mva.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_695-Palsson.pdf",
+      "filename": "InfaconXI_695-Palsson.pdf",
+      "bytes": 329520,
+      "sha256": "92f8e3f41a8a99d8e1dba27f2d9a74803e62da1ea430c66e898b7d72ddcb4ca9",
+      "pages": 8,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXI_695-Palsson.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf10_001.pdf",
+      "filename": "inf10_001.pdf",
+      "bytes": 372359,
+      "sha256": "de74c59ad9b77ad9e300c3e960b9996efa6d581250c40d1622876ec7e465503c",
+      "pages": 12,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf10_001.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/infacon16_prog.pdf",
+      "filename": "infacon16_prog.pdf",
+      "bytes": 395405,
+      "sha256": "bf127a1102194fd2768db1db4b263a75e14743dc473555aed830b56e6db2d7e8",
+      "pages": 3,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "infacon16_prog.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconX_008.pdf",
+      "filename": "InfaconX_008.pdf",
+      "bytes": 440043,
+      "sha256": "951c27039e601a2251891daf8cecb844f03bcd7d7b508e644c3487ab80c4c631",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconX_008.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/pdfs/kygc_2013_gaochuan.pdf",
+      "filename": "kygc_2013_gaochuan.pdf",
+      "bytes": 442834,
+      "sha256": "2ebcafbff08f17b98f3970314bc30ac47243f5266366ce093c5889f1f45bca32",
+      "pages": 4,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "kygc_2013_gaochuan.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN112837842B.pdf",
+      "filename": "CN112837842B.pdf",
+      "bytes": 454059,
+      "sha256": "cd043e0126ac118ae73a058183f2a5c59365b95a8983208fc4f597e2b2c53166",
+      "pages": 7,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN112837842B.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN112837842A.pdf",
+      "filename": "CN112837842A.pdf",
+      "bytes": 458726,
+      "sha256": "c9edf89889e57f8e2621a5941c1cc6b3b8f73294f1d69941ee3b8b445d3b0f58",
+      "pages": 7,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN112837842A.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/saimm_pyro2006_impala.pdf",
+      "filename": "saimm_pyro2006_impala.pdf",
+      "bytes": 462403,
+      "sha256": "9feac1358c9b1f4d38e867e9bad12cc69f8a3bbea603d7545a16ac088e00b7ca",
+      "pages": 20,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "saimm_pyro2006_impala.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_panjwani.pdf",
+      "filename": "inf15_panjwani.pdf",
+      "bytes": 474941,
+      "sha256": "f8f247e05f1479b3b25a324009c4da090508058ece76524fe7a2140e4da5943e",
+      "pages": 12,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_panjwani.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/tmp_pdfs_a06/nwu_shoko.pdf",
+      "filename": "nwu_shoko.pdf",
+      "bytes": 477349,
+      "sha256": "2d79ede421be1e9e031f42e6e6c245fc818178571888b3d2cb4941e0d0fde753",
+      "pages": 17,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "nwu_shoko.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN119774916A.pdf",
+      "filename": "CN119774916A.pdf",
+      "bytes": 534154,
+      "sha256": "64e05cca6c0929eb5cb4c94ff2c37504791fd24c5a5ee7ea0246e188711f2ce0",
+      "pages": 7,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN119774916A.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXV_P131-088-Eidet.pdf",
+      "filename": "InfaconXV_P131-088-Eidet.pdf",
+      "bytes": 536864,
+      "sha256": "efcb5169dbe92923733febb14961b985ea3a6e8d3fb3e9eb8e1fea94d0c1c712",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXV_P131-088-Eidet.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_chataway.pdf",
+      "filename": "inf15_chataway.pdf",
+      "bytes": 542672,
+      "sha256": "2b3dbc18f203eec7ca81eb6fc884e9257ca85a401f1e73a72c8f5e1777903e46",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_chataway.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf14_gerritsen.pdf",
+      "filename": "inf14_gerritsen.pdf",
+      "bytes": 547909,
+      "sha256": "f55c3fe8af6c3759ba7f798f3e5cb447164d65aa70a329943510261d7f9ffc00",
+      "pages": 11,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf14_gerritsen.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconIV_321-Innvaer.pdf",
+      "filename": "InfaconIV_321-Innvaer.pdf",
+      "bytes": 550322,
+      "sha256": "b54326a8623fbbbdff4001b136caac3e49f0c8935de3e9dfdf3bd3ef1d09f5b9",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconIV_321-Innvaer.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/METAL2023_breakages.pdf",
+      "filename": "METAL2023_breakages.pdf",
+      "bytes": 569151,
+      "sha256": "2869eea1ee00ff49d76c86f9dcdfccecdc9c2c7288daea77897806afdd4aa121",
+      "pages": 5,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "METAL2023_breakages.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_gaertner.pdf",
+      "filename": "inf15_gaertner.pdf",
+      "bytes": 621316,
+      "sha256": "22b4e6c5f0c099e4434fccd14486781f6ab12c8654a1006153a9beedf17806ce",
+      "pages": 12,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_gaertner.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/raw/agent02_cache/CN109251032A.pdf",
+      "filename": "CN109251032A.pdf",
+      "bytes": 635257,
+      "sha256": "be424fba3a3812b00d5727e05be732e899fd7bd9394d83fb99f2ba077bb3e13a",
+      "pages": 11,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "CN109251032A.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/jsaimm_v111n10a07_barker.pdf",
+      "filename": "jsaimm_v111n10a07_barker.pdf",
+      "bytes": 647330,
+      "sha256": "a6541f398a07e5afb992f916fccf8d7274de16ae3539825718b7b24547bc6b76",
+      "pages": 6,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "jsaimm_v111n10a07_barker.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_tesfahunegn.pdf",
+      "filename": "inf15_tesfahunegn.pdf",
+      "bytes": 655059,
+      "sha256": "905c8e1b898690181cd39c59495c8b8e29430b379aae7430b1523eaca1688231",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_tesfahunegn.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent08_pdfs/raincarbon_shaft_cpc.pdf",
+      "filename": "raincarbon_shaft_cpc.pdf",
+      "bytes": 658160,
+      "sha256": "7f51b2aff8fcfd67b6ae29a5f8471db633c4419772cf3ef6da1c1131a5f448c8",
+      "pages": 9,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "raincarbon_shaft_cpc.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/tmp_pdfs_a06/nwu_50b2.pdf",
+      "filename": "nwu_50b2.pdf",
+      "bytes": 661065,
+      "sha256": "c7f50ac94a72dab2a7e7857e66484563a37d356233492768b6df82eb3baaf9fc",
+      "pages": 34,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "nwu_50b2.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_762-VanDerBijl.pdf",
+      "filename": "InfaconXI_762-VanDerBijl.pdf",
+      "bytes": 669441,
+      "sha256": "233759c32dacc18932b11189b7b57f7c6210b2b1642568d25c92dd25a4cde512",
+      "pages": 7,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXI_762-VanDerBijl.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf14_mohanty.pdf",
+      "filename": "inf14_mohanty.pdf",
+      "bytes": 766462,
+      "sha256": "6c918ec71af43c1b5f04089fa5a996f4519d9b144a3e1a4915629fc5d0a9538c",
+      "pages": 9,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf14_mohanty.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXIV_358-Grinshpunt.pdf",
+      "filename": "InfaconXIV_358-Grinshpunt.pdf",
+      "bytes": 770504,
+      "sha256": "319a4967b0f4f080c4a1978b33f9e655c2565c799cd82213f340071822b2ee3c",
+      "pages": 9,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXIV_358-Grinshpunt.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/jsaimm_v111n10a09.pdf",
+      "filename": "jsaimm_v111n10a09.pdf",
+      "bytes": 831653,
+      "sha256": "5d153e2545d2b0db0a6dab696ed65a6a9ff74dd5a50515bace493f9443c0c305",
+      "pages": 6,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "jsaimm_v111n10a09.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/jsaimm_v093n07p177.pdf",
+      "filename": "jsaimm_v093n07p177.pdf",
+      "bytes": 850171,
+      "sha256": "fee519699100e993df097212df87182e8e52165fb4f5096eb94ce1ee3baa24f9",
+      "pages": 8,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "jsaimm_v093n07p177.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_769-Bullon.pdf",
+      "filename": "InfaconXI_769-Bullon.pdf",
+      "bytes": 860568,
+      "sha256": "c5b4690333afcf423218c65338edc402bf34239f28b0c85a947e915cfbe8bfdb",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXI_769-Bullon.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf14_kutsin.pdf",
+      "filename": "inf14_kutsin.pdf",
+      "bytes": 869306,
+      "sha256": "e797fd7b309115db86b0235c342dbb26446245ed9ac73bcd64400b8141acf8b5",
+      "pages": 5,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf14_kutsin.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/mintek_2018_transalloys.pdf",
+      "filename": "mintek_2018_transalloys.pdf",
+      "bytes": 894323,
+      "sha256": "645c6870510e2afde08dba5ae65cfbfd1c3094de7fe62b7d80208c89d99a1f4e",
+      "pages": 12,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "mintek_2018_transalloys.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconX_058.pdf",
+      "filename": "InfaconX_058.pdf",
+      "bytes": 904473,
+      "sha256": "148d55b6d06c01cddd1ffd27fea9b4db0e544e6ee60d2460c5860264642c4d9f",
+      "pages": 13,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconX_058.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent08_pdfs/icsoba_2015_coke_sulfur.pdf",
+      "filename": "icsoba_2015_coke_sulfur.pdf",
+      "bytes": 965804,
+      "sha256": "1b631c212d70f6eb40547ea05f27cce68707ed473d08481e6f75decfa8dbafd0",
+      "pages": 3,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "icsoba_2015_coke_sulfur.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_741-Ray.pdf",
+      "filename": "InfaconXI_741-Ray.pdf",
+      "bytes": 993885,
+      "sha256": "c4f1fa405fb447f03d27c47caf8f2145899a700de19f27072c45602cb64d3f6d",
+      "pages": 11,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXI_741-Ray.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/inf15_hannemann.pdf",
+      "filename": "inf15_hannemann.pdf",
+      "bytes": 996095,
+      "sha256": "2533a186cdd75fdbc7d55c691f85b859232d039460808d23785f9db5f44c5636",
+      "pages": 12,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "inf15_hannemann.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXIV_327-Skjeldestad.pdf",
+      "filename": "InfaconXIV_327-Skjeldestad.pdf",
+      "bytes": 1053624,
+      "sha256": "99b48ff1e3d18d0432dc1700fb399f39787402a0da350e29a36f0f59265c82d5",
+      "pages": 11,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXIV_327-Skjeldestad.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs_a07_r2/jsaimm_v120n11_08.pdf",
+      "filename": "jsaimm_v120n11_08.pdf",
+      "bytes": 1091123,
+      "sha256": "66db952ff8e86a7891716b2b2bee80739cb6fbb6a28edebcdb6dbbf7f966e9c3",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "jsaimm_v120n11_08.pdf"
+    },
+    {
+      "source_path": "/workspace/a06r2/pdf/coutouly.pdf",
+      "filename": "coutouly.pdf",
+      "bytes": 1163730,
+      "sha256": "c0035a6cc14223934214c513e430cf49e4c8c9d9371dc51a966cfc2f2453d1d3",
+      "pages": 54,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "coutouly.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/tmp_pdfs_a06/kth_1350712_v2.pdf",
+      "filename": "kth_1350712_v2.pdf",
+      "bytes": 1351222,
+      "sha256": "55da154c810818cb011e3e9735ec09d9b18e71ba8e0863fc96cbf27de59305f8",
+      "pages": 45,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "kth_1350712_v2.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXII_339-Gasik.pdf",
+      "filename": "InfaconXII_339-Gasik.pdf",
+      "bytes": 1375487,
+      "sha256": "fb17b3f0a5d09f9f91fc7945b88ee6ce37a0df90857d925546eb3590eb23ee33",
+      "pages": 10,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconXII_339-Gasik.pdf"
+    },
+    {
+      "source_path": "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconVI_1233-Fulgenzi.pdf",
+      "filename": "InfaconVI_1233-Fulgenzi.pdf",
+      "bytes": 1427304,
+      "sha256": "38991fce28b55b8e54eec01779154d68a232e6f7eb5c58e1ac22c298fab34bec",
+      "pages": 4,
+      "archive_part": "TDRS_PDF_PART_01.zip",
+      "archive_filename": "InfaconVI_1233-Fulgenzi.pdf"
+    }
+  ]
+}
