@@ -1,0 +1,142 @@
+{
+  "checkpoint": "checkpoint_01_baseline_audit",
+  "agent": "TDRS-BOT-05-PSD-BINDER",
+  "timestamp_utc": "2026-12-25T13:09:02.750Z",
+  "phase01_corpus_stats": {
+    "master_registry_rows": 472,
+    "binder_and_rheology_rows": 180,
+    "experimental_formulations_rows": 297,
+    "material_science_rows": 99,
+    "relevance_distribution": {
+      "A1_DIRECT_MANUFACTURING": 139,
+      "A2_DIRECT_PERFORMANCE": 121,
+      "B2_SUPPORTING_PROCESS": 51,
+      "C_ADJACENT_TRANSFER": 84,
+      "B1_SUPPORTING_MATERIAL": 74,
+      "U_UNCERTAIN": 3
+    }
+  },
+  "pillar_coverage_in_phase01": {
+    "1_PSD": {
+      "total": 101,
+      "directA": 68,
+      "supportingB": 12,
+      "adjacentC": 21,
+      "sampleIds": [
+        "A01-001",
+        "A01-002",
+        "A01-005",
+        "A01-011",
+        "A01-015",
+        "A01-020"
+      ]
+    },
+    "2_PACKING": {
+      "total": 64,
+      "directA": 27,
+      "supportingB": 13,
+      "adjacentC": 24,
+      "sampleIds": [
+        "A01-050",
+        "A02-014",
+        "A02-020",
+        "A03-001",
+        "A03-002",
+        "A03-005"
+      ]
+    },
+    "3_OBC": {
+      "total": 26,
+      "directA": 7,
+      "supportingB": 3,
+      "adjacentC": 16,
+      "sampleIds": [
+        "A01-002",
+        "A01-051",
+        "A03-005",
+        "A03-030",
+        "A03-031",
+        "A03-034"
+      ]
+    },
+    "4_PITCH": {
+      "total": 193,
+      "directA": 101,
+      "supportingB": 38,
+      "adjacentC": 54,
+      "sampleIds": [
+        "A01-001",
+        "A01-002",
+        "A01-004",
+        "A01-008",
+        "A01-009",
+        "A01-012"
+      ]
+    },
+    "5_WETTABILITY": {
+      "total": 24,
+      "directA": 3,
+      "supportingB": 5,
+      "adjacentC": 16,
+      "sampleIds": [
+        "A01-002",
+        "A02-052",
+        "A03-022",
+        "A03-024",
+        "A03-033",
+        "A03-036"
+      ]
+    },
+    "6_KNEADING": {
+      "total": 105,
+      "directA": 64,
+      "supportingB": 16,
+      "adjacentC": 25,
+      "sampleIds": [
+        "A01-002",
+        "A01-004",
+        "A01-009",
+        "A01-010",
+        "A01-011",
+        "A01-012"
+      ]
+    },
+    "7_SEGREGATION": {
+      "total": 5,
+      "directA": 5,
+      "supportingB": 0,
+      "adjacentC": 0,
+      "sampleIds": [
+        "A03-041",
+        "A04-037",
+        "A05-024",
+        "A09-049",
+        "A09-050"
+      ]
+    },
+    "8_FLOWABILITY": {
+      "total": 73,
+      "directA": 41,
+      "supportingB": 20,
+      "adjacentC": 12,
+      "sampleIds": [
+        "A01-002",
+        "A01-014",
+        "A01-015",
+        "A01-017",
+        "A01-025",
+        "A01-029"
+      ]
+    }
+  },
+  "identified_phase02_priority_gaps": [
+    "Pillar 7 (Segregation): Severely under-covered in Phase 01 (only 5 hits). Need Elkem/INFACON/Russian/Chinese quantitative segregation tests (D = phi1/phi2, molten-column settling vs yield stress, dry bin segregation, Bullon & Perez 2007, Lindstad/Elkem, Skjeldestad 2019).",
+    "Pillar 5 (Wettability & Interfacial Chemistry): Only 3 direct A hits vs 16 adjacent C. Need direct ECA vs CPC sessile drop contact angle, wetting temperature Tw, pore penetration kinetics, surface oxygen/functional groups, and strict transferability boundary from Al-anode literature (Kocaefe, Sarkar, Couderc, Adams).",
+    "Pillar 3 (Binder Demand & OBC): Only 7 direct A hits. Need quantitative OBC models (BET/Blaine surface area, void fraction, intraparticle pore absorption, film thickness), industrial 20-30 wt% Soderberg vs 13-17 wt% Al-anode contrast, and under-pitched vs over-pitched failure thresholds.",
+    "Pillar 1 (PSD Grading): 68 direct A hits mostly patent sieve tables; need Fuller/Andreasen/Dinger-Funk q-exponent theory, Dmax limits vs electrode diameter, and fines/superfines (<0.075 mm / <0.045 mm) impact on flowability, resistivity, and thermal shock.",
+    "Pillar 2 (Packing Density & Void Fraction): 27 direct A hits; need VBD/tap density, interparticle void vs intraparticle open porosity (ECA vs GCA vs CPC vs graphite vs butts), mercury porosimetry/pore-size distribution, and pitch absorption.",
+    "Pillar 4 (Pitch Properties): 101 direct A hits; need structured Mettler vs R&B vs Kraemer-Sarnow SP conversions, viscosity-temperature Arrhenius/WLF activation energy, alpha1-QI vs alpha2-QI/mesophase, beta-resin (TI-QI), Alcan/Modified Conradson CV, and low-PAH/bio/petroleum pitch alternatives.",
+    "Pillar 6 (Kneading & Mixing): 64 direct A hits; need quantitative Tmix - SP windows, specific shear energy (kWh/t), residence time, sigma-blade vs Buss Ko-Kneader vs Eirich intensive mixer, attrition/fines generation, and pitch oxidation.",
+    "Pillar 8 (Green Paste Flowability & Rheology): 41 direct A hits; need exact Elkem fluidity/flowability, GOST/YB/T cone slump, elongation/spread, viscosity/yield stress at 100-220 C, and bridging vs soft breakage / run-out operating windows."
+  ]
+}

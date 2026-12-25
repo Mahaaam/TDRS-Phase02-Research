@@ -1,0 +1,56 @@
+{
+  "agent": "TDRS-BOT-05-PSD-BINDER",
+  "timestamp_tehran": "2026-12-25 16:58:43 +03:30",
+  "phase": "WAVE 2 COMPLETE - All Wave 1 + Wave 2 Deliverables Verified & Hashed",
+  "status": "completed",
+  "wave1_row_counts": {
+    "BOT05_PARTICLE_SIZE_csv": 50,
+    "BOT05_BINDER_DATABASE_csv": 35,
+    "BOT05_RHEOLOGY_csv": 30,
+    "total": 115
+  },
+  "wave2_net_new_counts": {
+    "BOT05_PARTICLE_SIZE_csv": 8,
+    "BOT05_BINDER_DATABASE_csv": 7,
+    "BOT05_RHEOLOGY_csv": 6,
+    "total": 21
+  },
+  "row_counts": {
+    "BOT05_PARTICLE_SIZE_csv": 58,
+    "BOT05_BINDER_DATABASE_csv": 42,
+    "BOT05_RHEOLOGY_csv": 36,
+    "total_structured_rows": 136
+  },
+  "domain_breakdown": {
+    "BOT05_PARTICLE_SIZE": {
+      "A1": 13,
+      "A2": 37,
+      "C_ADJACENT_TRANSFER": 8
+    },
+    "BOT05_BINDER_DATABASE": {
+      "A1": 14,
+      "A2": 19,
+      "C_ADJACENT_TRANSFER": 9
+    },
+    "BOT05_RHEOLOGY": {
+      "A1": 14,
+      "A2": 18,
+      "C_ADJACENT_TRANSFER": 4
+    },
+    "total": {
+      "A1": 41,
+      "A2": 74,
+      "C_ADJACENT_TRANSFER": 21
+    }
+  },
+  "sha256": {
+    "BOT05_PARTICLE_SIZE.csv": "158f21151f3a6350f60a85315ab50a7682c079e2fa339316cece2ff22fcf56af",
+    "BOT05_BINDER_DATABASE.csv": "b450390b7d568eb6cc480865a6a3bc810e372addaf7c08bd8b8b438846cd2bb2",
+    "BOT05_RHEOLOGY.csv": "09e424adb99af3ad20459ec61d439f21825ab2f3281d32f9359d6243ee669ad3",
+    "BOT05_TECHNICAL_SUMMARY.md": "82cf12c47803fdd8c1651efa923119cc89eb2cda8737552a491cf700994285e4"
+  },
+  "downloaded_pdfs": [
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/pdfs/ICSOBA_2016_CB04_Hohl_Eirich.pdf",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/pdfs/Oxford_Elkem_Kamilova_Segregation.pdf"
+  ]
+}
