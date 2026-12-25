@@ -1,0 +1,95 @@
+{
+  "campaign": "PROJECT TOMM - TDRS EMERGENCY RESEARCH PHASE 02",
+  "master_bot": {
+    "name": "TDRS-MASTER-02",
+    "id": "1945d17d-711a-42cd-b4ee-40d2cbaf82f9"
+  },
+  "consolidated_at_tehran": "2026-12-25 17:28:16 +03:30",
+  "account_reset_tehran": "2026-12-25 18:04:00 +03:30",
+  "phase01_baseline_preserved": true,
+  "master_totals": {
+    "master_source_registry_rows": 681,
+    "phase01_audited_rows": 472,
+    "phase02_net_new_sources": 209,
+    "master_formulation_rows": 639,
+    "master_experimental_results_rows": 289,
+    "master_pdf_manifest_rows": 211,
+    "unique_validated_pdfs_delivered": 185,
+    "master_equipment_rows": 67,
+    "master_laboratory_methods_rows": 20,
+    "master_standards_rows": 39,
+    "master_duplicate_register_rows": 749
+  },
+  "bots": [
+    {
+      "name": "TDRS-BOT-01-PDF-RECOVERY",
+      "id": "6c66c454-1dd3-43de-aa8c-8cb293f77a23",
+      "status": "WAVE2_COMPLETED",
+      "summary": "185 unique validated PDFs (137/159 direct links + 24 sibling PDFs); 211 manifest rows; delivered in <=20MB ZIP parts",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-01-PDF-RECOVERY/"
+    },
+    {
+      "name": "TDRS-BOT-02-CHINESE-PATENTS",
+      "id": "1e0bc418-5f78-4ce9-9eb4-165edf2f39e9",
+      "status": "WAVE2_COMPLETED",
+      "summary": "101 CN patents audited (59 baseline + 42 new), 85 with examples, 421 worked/comparative rows",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/"
+    },
+    {
+      "name": "TDRS-BOT-03-INTERNATIONAL-PATENTS",
+      "id": "7f51c2cc-e299-4a19-9c10-dd565746b741",
+      "status": "WAVE2_COMPLETED",
+      "summary": "52 non-Chinese patents across 10 jurisdictions (17 enriched + 35 net-new families), 136 worked examples",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-03-INTERNATIONAL-PATENTS/"
+    },
+    {
+      "name": "TDRS-BOT-04-FORMULATION",
+      "id": "668edb36-7b29-47ed-a83b-bb81eadeff62",
+      "status": "COMPLETED",
+      "summary": "24 verified sources, 82 controlled formulation rows, 105 pairwise substitution comparisons across 15 series",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/"
+    },
+    {
+      "name": "TDRS-BOT-05-PSD-BINDER",
+      "id": "a6fe59fa-de08-480d-a017-06140d992e56",
+      "status": "WAVE2_COMPLETED",
+      "summary": "136 verified rows (58 PSD, 42 binder, 36 rheology; A1:41, A2:74, C_ADJACENT:21)",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/"
+    },
+    {
+      "name": "TDRS-BOT-06-LAB-STANDARDS",
+      "id": "5820036a-a91d-41d8-a030-f796dfe23bc5",
+      "status": "WAVE2_COMPLETED",
+      "summary": "39 standards, 12 lab methods, 17 QC instruments, 266 acceptance specs, 8 lab baking protocols",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/"
+    },
+    {
+      "name": "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT",
+      "id": "8b150fed-75b3-465a-83a8-19fddc21c3ca",
+      "status": "WAVE2_COMPLETED",
+      "summary": "50 OEM/installed equipment rows, 23 production lines, 20 industrial EIA/audit cases, 21 primary PDFs",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/"
+    },
+    {
+      "name": "TDRS-BOT-08-FAILURE-ANALYSIS",
+      "id": "0c235f19-bee3-4882-9772-8c25afe00e7f",
+      "status": "WAVE2_COMPLETED",
+      "summary": "48 failure cases (16 paste / 24 furnace / 8 combined), 51 corrective actions, 36 verified sources",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/"
+    },
+    {
+      "name": "TDRS-BOT-09-HISTORICAL-RESEARCH",
+      "id": "40f2f572-10cb-4bdf-8ad9-f92f293b3035",
+      "status": "WAVE2_COMPLETED",
+      "summary": "44 non-patent RU/EE/CN sources (42 net-new), 24 quantitative technical findings, 6 verified PDFs",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/"
+    },
+    {
+      "name": "TDRS-BOT-10-DATA-AUDIT",
+      "id": "c1636624-f836-4f81-a7ae-cddeccf7bd43",
+      "status": "WAVE2_COMPLETED",
+      "summary": "70/70 missing IDs & 10/10 flagged IDs resolved; 96 Phase-01 + 653 Phase-02 cross-duplicate rows audited",
+      "output_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/"
+    }
+  ]
+}
