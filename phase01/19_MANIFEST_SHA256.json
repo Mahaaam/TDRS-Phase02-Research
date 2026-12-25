@@ -1,0 +1,114 @@
+{
+  "campaign": "PROJECT TOMM - SODERBERG ELECTRODE PASTE EMERGENCY DEEP INDUSTRIAL RESEARCH CAMPAIGN",
+  "generated_utc": "2026-12-25T12:45:29Z",
+  "files": [
+    {
+      "filename": "01_MASTER_SOURCE_REGISTRY.csv",
+      "bytes": 972267,
+      "lines": 473,
+      "sha256": "135fd9e281feaa7eea73c858fd1740431b1289b1eddf49153a1adc6f5f52d039"
+    },
+    {
+      "filename": "02_MASTER_SOURCE_REGISTRY.jsonl",
+      "bytes": 1278649,
+      "lines": 472,
+      "sha256": "c8a7c24d2caf4573ae2088da6b0e454a56b79ea0fd937858303f257206d5ec22"
+    },
+    {
+      "filename": "03_DIRECT_MANUFACTURING.csv",
+      "bytes": 327354,
+      "lines": 140,
+      "sha256": "3d5f66044a8896bb0bbe094b69be667fabb36645296b38e1c0713769fbad347b"
+    },
+    {
+      "filename": "04_DIRECT_PERFORMANCE.csv",
+      "bytes": 224290,
+      "lines": 122,
+      "sha256": "3ca0930f5c7d645740c7ae61602d84e7de34ac3b7925583090b29bee2d585e4a"
+    },
+    {
+      "filename": "05_PATENT_FAMILIES.csv",
+      "bytes": 119666,
+      "lines": 121,
+      "sha256": "6136d5f07f94c8065498633af1c7fe938528796bed770d39eef37cff45f3620b"
+    },
+    {
+      "filename": "06_EXPERIMENTAL_FORMULATIONS.csv",
+      "bytes": 367734,
+      "lines": 298,
+      "sha256": "585e912fc7ece4b25a00bb59d35429ea1279aa80d78e8aaced06f7511aecd8af"
+    },
+    {
+      "filename": "07_THESES_AND_DISSERTATIONS.csv",
+      "bytes": 66945,
+      "lines": 35,
+      "sha256": "5bb9591e9ae33f6a60a981a1feeee754877f90b9b107bf1b6633260c3c9e46eb"
+    },
+    {
+      "filename": "08_INDUSTRIAL_CONFERENCE_PAPERS.csv",
+      "bytes": 113604,
+      "lines": 66,
+      "sha256": "7953a8bfff7772658ba2628b86969924568ca92a0c5c3a6f4e4c0cbd8fdba0e6"
+    },
+    {
+      "filename": "09_MATERIAL_SCIENCE.csv",
+      "bytes": 210260,
+      "lines": 100,
+      "sha256": "104d434184553115ab695f08860f376f141b893729adb74214666b6e996ad41b"
+    },
+    {
+      "filename": "10_BINDER_AND_RHEOLOGY.csv",
+      "bytes": 402167,
+      "lines": 181,
+      "sha256": "ea77c2e7cd7c90fbd2b4c0d0a7c77c3831d63b1266b994943e5ce52bca4a4ae9"
+    },
+    {
+      "filename": "11_MANUFACTURERS_AND_EQUIPMENT.csv",
+      "bytes": 183761,
+      "lines": 98,
+      "sha256": "01fe388114a9cd591435901881b7dd4c4af3a6f686f695b057dcafd769a5ae99"
+    },
+    {
+      "filename": "12_DIRECT_PDF_LINKS.csv",
+      "bytes": 65632,
+      "lines": 160,
+      "sha256": "c6e3c5d3c5019f3c0a3cb6f17909966218fcf73bc6c3d85afa43b7eea4722dcf"
+    },
+    {
+      "filename": "13_UNCERTAIN_SOURCES.csv",
+      "bytes": 7546,
+      "lines": 6,
+      "sha256": "38f04ac6c8a937f6112754efdb52bc8699996a6c70b2880a68e91a16573f96a7"
+    },
+    {
+      "filename": "14_DUPLICATE_REGISTER.csv",
+      "bytes": 24257,
+      "lines": 58,
+      "sha256": "3ff688c4a9048e231d63cd5066af299cddc9f35b44b3292cd47677ee79828660"
+    },
+    {
+      "filename": "15_RESEARCH_GAPS.md",
+      "bytes": 7936,
+      "lines": 46,
+      "sha256": "9ad9f772fedc6dc70c6e9e6bd769659204368bec9edc8ec08e91695836d539e4"
+    },
+    {
+      "filename": "16_TECHNICAL_FINDINGS.md",
+      "bytes": 14283,
+      "lines": 93,
+      "sha256": "f0f98b83a0452f058f4cc0832cbcf67320e5d6788f0da50b268d5d3435a8d084"
+    },
+    {
+      "filename": "17_AGENT_STATUS.json",
+      "bytes": 5984,
+      "lines": 189,
+      "sha256": "e552889d80c76caf6b3791ee10da4a2b21c1f981e350fb095bb6c2c6a0f78082"
+    },
+    {
+      "filename": "18_CHECKPOINTS.json",
+      "bytes": 5250,
+      "lines": 152,
+      "sha256": "292b1ab0e2a26562f9badfc77d3fd2fb306c1526ac3a39aeb2c35f2c7fc3ee34"
+    }
+  ]
+}
