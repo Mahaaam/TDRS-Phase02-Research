@@ -1,0 +1,18 @@
+{
+  "bot_id": "TDRS-BOT-08-FAILURE-ANALYSIS",
+  "timestamp_tehran": "2026-12-25 16:51:53 +03:30",
+  "stage": "checkpoint_wave2_01_multilingual_search_and_extraction",
+  "wave1_cases_preserved": 34,
+  "wave1_actions_preserved": 35,
+  "wave2_sources_extracted_so_far": [
+    "Northwest Ferroalloy 25 MVA FeSi (ZH)",
+    "Shizuishan Hengtai Carbon Forensic Atlas (ZH)",
+    "Sichuan 12.5 MVA CaC2 VM 16.5%->11.5% (ZH)",
+    "Serov Ferroalloy Plant RU2529235C2 (RU)",
+    "Kamilova/Elkem Oxford Segregation PDF (NO/UK)"
+  ],
+  "pdfs_downloaded": [
+    "pdfs/Kamilova_Elkem_Oxford_Segregation.pdf"
+  ],
+  "next_step": "Fetch 1-2 more Russian/CIS & INFACON/India/Brazil/Norway sources (including InfaconX_058 Elkem Melting & Densification local PDF + any top RU/INFACON links), then append Wave 2 cases & actions and verify all files."
+}

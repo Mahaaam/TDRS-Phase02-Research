@@ -1,0 +1,30 @@
+{
+  "bot_id": "TDRS-BOT-08-FAILURE-ANALYSIS",
+  "timestamp_tehran": "2026-12-25 16:48:12 +03:30",
+  "stage": "checkpoint_final_verified_complete",
+  "status": "COMPLETED",
+  "primary_deliverables": {
+    "BOT08_FAILURE_DATABASE": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_FAILURE_DATABASE.csv",
+      "rows": 34,
+      "manufacturing_paste": 8,
+      "furnace_operation": 20,
+      "combined": 6
+    },
+    "BOT08_CORRECTIVE_ACTIONS": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_CORRECTIVE_ACTIONS.csv",
+      "rows": 35,
+      "manufacturing_paste": 11,
+      "furnace_operation": 22,
+      "combined": 2
+    }
+  },
+  "sources_audited": {
+    "total": 28,
+    "baseline": 22,
+    "new_web": 6,
+    "full_text_extracted": 26,
+    "fetch_503_logged_as_gap": 2
+  },
+  "verification": "PASSED (Python csv.DictReader, strict enum checks, referential integrity, SHA-256 manifest generated, baseline read-only untouched)"
+}

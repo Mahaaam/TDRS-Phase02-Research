@@ -1,0 +1,8 @@
+{
+  "bot_id": "TDRS-BOT-08-FAILURE-ANALYSIS",
+  "timestamp_tehran": "2026-12-25 16:41:48 +03:30",
+  "stage": "checkpoint_02_local_extraction_and_web_discovery",
+  "baseline_pdfs_audited": 22,
+  "new_web_sources_fetched": 5,
+  "next_step": "Audit remaining high-value local PDFs (Vatland, NML_9.01, NML_6018, Mintek 2018 Transalloys, Roos MSc, Glastonbury PhD) + any new INFACON/Chinese/Russian URLs, then compile BOT08_FAILURE_DATABASE.csv and BOT08_CORRECTIVE_ACTIONS.csv."
+}
