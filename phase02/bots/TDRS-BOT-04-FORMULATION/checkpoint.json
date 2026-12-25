@@ -1,0 +1,32 @@
+{
+  "bot": "TDRS-BOT-04-FORMULATION",
+  "master": "TDRS-MASTER-02",
+  "timestamp_tehran": "2026-12-25 17:20:38 +03:30",
+  "stage": "completed_and_audited",
+  "status": "COMPLETED",
+  "deliverables": [
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/BOT04_FORMULATION_DATABASE.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/BOT04_SUBSTITUTION_MATRIX.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/BOT04_EXPERIMENTAL_EVIDENCE.jsonl",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/BOT04_SUMMARY_REPORT.md",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-04-FORMULATION/checkpoint.json"
+  ],
+  "counts": {
+    "audit_passed": true,
+    "audit_errors": [],
+    "unique_sources": 24,
+    "direct_soderberg_sources": 22,
+    "adjacent_transfer_sources": 3,
+    "note_dual_scope_sources": "BOT04-PIROGOV-2006 covers both direct_soderberg (S01) and adjacent_transfer (S02, S03)",
+    "total_formulation_rows": 82,
+    "direct_soderberg_rows": 63,
+    "adjacent_transfer_rows": 19,
+    "experimentally_demonstrated_rows": 82,
+    "mathematical_inference_rows": 0,
+    "substitution_matrix_series": 15,
+    "substitution_matrix_rows": 105,
+    "substitution_direct_soderberg_rows": 58,
+    "substitution_adjacent_transfer_rows": 47,
+    "substitution_derived_mathematical_inference_rows": 100
+  }
+}
