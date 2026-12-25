@@ -1,0 +1,23 @@
+{
+  "checkpoint": "checkpoint_01_baseline",
+  "timestamp_utc": "2026-12-25T13:08:36.575Z",
+  "bot": "TDRS-BOT-04-FORMULATION",
+  "phase": "Phase 1 - Baseline Audit Complete",
+  "baseline_dir": "/workspace/TDRS_EMERGENCY_RESEARCH",
+  "baseline_read_only_verified": true,
+  "baseline_stats": {
+    "total_pdfs_in_baseline": 124,
+    "master_registry_rows": 472,
+    "experimental_formulations_rows": 297,
+    "sources_mentioning_both_anthracite_and_cpc_in_exp_csv": 39,
+    "master_registry_comparative_candidates": 49
+  },
+  "key_baseline_gaps_identified": [
+    "No single peer-reviewed open-access lab study in Phase 1 systematically varying ECA:CPC ratio (100:0 to 0:100) at 900-1000 C Soderberg baking endpoint with full property suite.",
+    "US4534951A has controlled 0-30% coarse anthracite/petcoke substitution table but at 2850 C graphitized endpoint (non-SAF adjacent transfer).",
+    "NML_6018.pdf (Chatterjee et al.) has experimental comparison of GCA vs CPC-derived dense carbon aggregate (DCA) & blended aggregates in Soderberg paste.",
+    "Chinese & Russian patents (CN112837842B, CN119774916A, CN120794627A, CN121627417B, RU2264981C1) have worked examples with ECA+CPC blends, some with comparative examples.",
+    "Commercial TDS (Western Electrodes, El 6 Novosibirsk, Rheinfelden Carbon) separate ECA-base vs GCA-base vs CPC-base grades, useful as industrial benchmarks but not controlled substitution experiments."
+  ],
+  "next_phase": "Phase 2 - Targeted Literature Discovery & Full-Text Recovery across English, Russian, Chinese, and Scandinavian/international sources"
+}
