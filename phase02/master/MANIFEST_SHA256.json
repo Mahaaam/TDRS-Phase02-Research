@@ -1,0 +1,692 @@
+{
+  "generated_at_tehran": "2026-12-25 17:28:16 +03:30",
+  "master_files": {
+    "MASTER_SOURCE_REGISTRY.csv": {
+      "bytes": 316729,
+      "sha256": "35ed90e2623316d211705b8aa4a419e2ce33721237e519d575698c28ec2e8de5"
+    },
+    "MASTER_SOURCE_REGISTRY.jsonl": {
+      "bytes": 605764,
+      "sha256": "1675d573cb1ffe2d6e26e077dc4dc7b2c943c02a981afb31860074b81c2f28c3"
+    },
+    "MASTER_FORMULATION_DATABASE.csv": {
+      "bytes": 398168,
+      "sha256": "15aa47574c87fdc99ca9f69af1d2e1854c4407b8493a2d4ed6b58eeffe46cb45"
+    },
+    "MASTER_EXPERIMENTAL_RESULTS.csv": {
+      "bytes": 219028,
+      "sha256": "565fda54196233d4c11e5b5d4eef88b862ac1faa1db96655e760f514c7e6fd7b"
+    },
+    "MASTER_PDF_MANIFEST.csv": {
+      "bytes": 57780,
+      "sha256": "5e0aebb83bf3929478b4b40ccf32de5965088cc4c25369120ff0562b823b2c4b"
+    },
+    "MASTER_EQUIPMENT_DATABASE.csv": {
+      "bytes": 43152,
+      "sha256": "a8d1501d6b990123423115bbf99ead8b4f70f38d305c1ea852073a4ed81c2a40"
+    },
+    "MASTER_LABORATORY_METHODS.csv": {
+      "bytes": 18383,
+      "sha256": "489c86375d733aac6a4ef6df78932710e076107f7333fefa0ecccfadb6394d14"
+    },
+    "MASTER_STANDARDS.csv": {
+      "bytes": 31589,
+      "sha256": "b7920be3e89b54bc3e8e1dc823a7304978bc4215b465469d8df3388ec013a86c"
+    },
+    "MASTER_DUPLICATE_REGISTER.csv": {
+      "bytes": 316957,
+      "sha256": "df32f910bbb12eda5e38c7c82032b88f843dc8d37fb500420df2b3a2f90ead69"
+    },
+    "MASTER_REMAINING_GAPS.md": {
+      "bytes": 3362,
+      "sha256": "018912848fae1972a0bb2c19e64e09a545103d5c108bd264524e1b4c90c36f41"
+    },
+    "MASTER_BOT_STATUS.json": {
+      "bytes": 4358,
+      "sha256": "5b1c399b8841805c9fc2857c93c3832addd9872f0aa3e4ff054e16fb970735f0"
+    }
+  },
+  "bot_deliverables_count": 160,
+  "bot_deliverables": {
+    "TDRS-BOT-01-PDF-RECOVERY/BOT01_PDF_MANIFEST.csv": {
+      "bytes": 56115,
+      "sha256": "8d41163a31d7afbb9da723cc8e04ef09380348e3a54bc1827bb8881e4a28905b"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/BOT01_SUMMARY.md": {
+      "bytes": 3130,
+      "sha256": "4bed5e32b56b2339c7305bef844ca4c2354ec702b1b640de29718060597e5777"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/build_packages_and_manifest.py": {
+      "bytes": 15959,
+      "sha256": "8b759d69df5b591676b13e4ffcc35c7074c1afa59d718f2136ca0be50f5b2aae"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/checkpoint.json": {
+      "bytes": 10989,
+      "sha256": "c5e05939e3b20f2ffcbce516ffe396ab89bc2938e31d443d1babe20101d8c871"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/download_remote_pdfs.py": {
+      "bytes": 11393,
+      "sha256": "181b21ee99c108e0d589471e261bb8967d6c195cd7845daca7dc6fde465edc2f"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/local_pdf_inventory.json": {
+      "bytes": 39230,
+      "sha256": "90e7b925deecba9c413f99a38817d7b4a47729f3439cbf5923e5f1bb88fd9e99"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/part01_items.json": {
+      "bytes": 23079,
+      "sha256": "1a149826365c013c87ae9e0eb0b6f41a1e2db577ee0b641733ec6f71f8e44d51"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/remote_download_results.json": {
+      "bytes": 86225,
+      "sha256": "3b41480fe1e86f5829adf3f0cfc8a0432762aa13c5fb44db18a4f39f42c3a3c9"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/repackage_under_20mb.py": {
+      "bytes": 17410,
+      "sha256": "b39fa5fc82681cadebf91cf1d0a91160f904d5ece923bbce462f967871320e80"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/retry_polite.py": {
+      "bytes": 7624,
+      "sha256": "a0416195f44561273d374487ed50ab00c82a9b8f6dc1741c9a7d8c3ec4d63099"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/validate_existing.py": {
+      "bytes": 7455,
+      "sha256": "e204601f548030859b028b5ea835a214e8a1627e1485c907511500fac6176396"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/wave2_harvest_and_package.py": {
+      "bytes": 21882,
+      "sha256": "4458c1de9b63ce68c49f59fcc7231d274086db246714d95e406a445394c8dad6"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/wave2_recover_30.py": {
+      "bytes": 10623,
+      "sha256": "370cacaf1bdacd6e8e97faa6c7b051d55e0fab6651ac84e37c3888fa9c04314f"
+    },
+    "TDRS-BOT-01-PDF-RECOVERY/wave2_recovery_results.json": {
+      "bytes": 8375,
+      "sha256": "7f0a1ed2f403c09af22f6be4937122c2ae99d5d7e580a707475cb51749f8aac6"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/01_EXISTING_59_CN_PATENTS_AUDIT.csv": {
+      "bytes": 23183,
+      "sha256": "4f3baa11dc7463d779f187edea70f6ac95a5ab6c35222beef236cf0be0e38513"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/02_NEW_TARGETED_CN_PATENTS.csv": {
+      "bytes": 9851,
+      "sha256": "8949e9dff85ba9ddb0960a4a51a481eee492f2b3e14c08802bfe48968c651b9a"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/04_CHINESE_TERMINOLOGY_GLOSSARY.csv": {
+      "bytes": 4914,
+      "sha256": "fabf959e38def39d06517248a6eba3edec2e33703d0e836dcae350cdeaf32d07"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/05_TECHNICAL_SYNTHESIS_CN_PATENTS.md": {
+      "bytes": 6832,
+      "sha256": "6325dbdf02ba2ae680d2f2598cb55c9102db36d86c79524e12f05f339cd82660"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/BOT02_CHINESE_PATENT_EVIDENCE.jsonl": {
+      "bytes": 1107954,
+      "sha256": "30d771c293ea51dc5e2510e4b8a3c33f60ef9b391dcaafe4501204648f7f70d0"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/BOT02_CHINESE_PATENT_EXAMPLES.csv": {
+      "bytes": 804967,
+      "sha256": "7052facd109131268ba37c4c08298f52fe9a62bb67eead403f74ae08aec5d8c2"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/MANIFEST_SHA256.json": {
+      "bytes": 2220,
+      "sha256": "e1113500cb2412740c94f8773c07baba800648ba5b2852f269037c9d8b3774c1"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/STATUS.json": {
+      "bytes": 1293,
+      "sha256": "e3d9a8f15ab0b163ceed4581243d0372e03560da6a4175c358dd8616feaaca90"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/checkpoint.json": {
+      "bytes": 1293,
+      "sha256": "e3d9a8f15ab0b163ceed4581243d0372e03560da6a4175c358dd8616feaaca90"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/extract_examples_compact.py": {
+      "bytes": 1562,
+      "sha256": "017126c341094281b03ebc9cc5cb39e56c37630a9db9ebabeef5b8a2c9010c26"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/fetch_cn_patents.py": {
+      "bytes": 8724,
+      "sha256": "3ca60364ec09140c806785605ac9a01e130e7466bee2452c59a641cbfc7afda5"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/finalize_deliverables.py": {
+      "bytes": 20281,
+      "sha256": "6520afd2a788d51f2d2087c28a75bb62b4efa2764a42b517fbf66d2a20aea574"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/finalize_wave2.py": {
+      "bytes": 16561,
+      "sha256": "700dfe594d2f811c344ccf1e11048a49c175ba3e045654099a63e51f75949887"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/import_verified_baseline.py": {
+      "bytes": 8557,
+      "sha256": "225524816dab9ad45675896a4256de985620e336f1c82febcc2f62841b78d1eb"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/md_to_cache_json.py": {
+      "bytes": 3910,
+      "sha256": "eb26820912e0586020d47b81ce48f55b130b7c972f5a314efe3b8c8ae1114a41"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/parse_cn_spec_examples.py": {
+      "bytes": 13442,
+      "sha256": "f704ed0e95fee846f0eec2a0563dd40d4acc941dfe63588544321702fb1b7501"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/patch_hyphen.py": {
+      "bytes": 1033,
+      "sha256": "cbeb8470db06daab3d6212a49a452845571090cc5f93c69898bbe5adcbdcc7bb"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/save_batch.py": {
+      "bytes": 4092,
+      "sha256": "581f0230949412b69b72b5ba7c1b9edbf5a8c110f36da43d048ade89e675f34e"
+    },
+    "TDRS-BOT-02-CHINESE-PATENTS/scripts/show_patent_examples.py": {
+      "bytes": 1441,
+      "sha256": "67970431f9bc804b6a5284798343286595231e18aa546ae2cfd0f48171a29cd7"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/00_INTERNATIONAL_PATENTS_SUMMARY.md": {
+      "bytes": 12385,
+      "sha256": "9998a6f1df85cdb671840e3c383243a08e117cca5e21b414871e98ef0d3895b9"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/BOT03_INTERNATIONAL_PATENTS.csv": {
+      "bytes": 37994,
+      "sha256": "c211f8218cbd3d9ca490584c1fa00786284714ffafc97d3e88c57e356c6be49c"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/BOT03_WORKED_EXAMPLES.jsonl": {
+      "bytes": 142389,
+      "sha256": "3622dcb0c2287db8df9c86dc97702dee8c5519fa84625fd02cd9711ca47f7560"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/checkpoint.json": {
+      "bytes": 1357,
+      "sha256": "a8262c73e957de8e5fc9628aeb3413048b4970d052de6cd27a756c1fe858e6b4"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/EP0142476A2.md": {
+      "bytes": 537,
+      "sha256": "71d0fe5493a651ed277d3275c41ec611ca72acc2168e0ffc40cbf00b44ed109d"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/EP0957150A1.md": {
+      "bytes": 571,
+      "sha256": "1b680db133850c1b146268e4d0ca0040515e47cd46b081fc6a17fe31308ba8b9"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/EP1130077A2.md": {
+      "bytes": 763,
+      "sha256": "5c57b7bd9b72403871fd98dfa83e7a09163c348b8339240a1f5d95a704304f79"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/EP4215597A1.md": {
+      "bytes": 986,
+      "sha256": "f8a6692e7117434077ea58c98f20b02a944acadebc64646b1a198d0217a3a980"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/JP2022059594A.md": {
+      "bytes": 855,
+      "sha256": "19f9b23242ff0629de1ad3ff1de4c6786ccecada555f3770f857d5589e6da01f"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/JP4311777B2.md": {
+      "bytes": 659,
+      "sha256": "5a07839a398c62317fb0c6db8fdedaecfba6c399cb9a068b6c5ae698c57a842f"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/KR102899450B1.md": {
+      "bytes": 1147,
+      "sha256": "a746313460297c887a8e2a28171abdec773bb733c2c9ddf1217a078d2c5f9b59"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/KR20230037888A.md": {
+      "bytes": 726,
+      "sha256": "ebff59e11a94aa75af21ab1056beb4e362dfd104d7878d29fd6316c284196a72"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/KR20240072737A.md": {
+      "bytes": 976,
+      "sha256": "39f807e8cb569b3cecb59c507457fb46cf69658384139102837224bc7c0f4c33"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/NO149451B.md": {
+      "bytes": 562,
+      "sha256": "679ce77f5946e20c3d0f737682eb8cec008e93dbc410dd7c37dfa82fbf295a09"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/NO177066B.md": {
+      "bytes": 480,
+      "sha256": "68318f68f4f00fded659a7643800f34084ae986d45002f658e637d442fd7ac38"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2088694C1.md": {
+      "bytes": 533,
+      "sha256": "b045007864d3c6a2eaea72818490ef6505055e8c825de48a1cc1a1a0b012944e"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2091511C1.md": {
+      "bytes": 519,
+      "sha256": "43674f08485d55df0ea4c0c0b2b70e34e23256039fec108803012a3d62626ad0"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2121989C1.md": {
+      "bytes": 888,
+      "sha256": "476ab9efaa6831ccc2104fae82a256e59281032080dd4d585405ee450124f133"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2132411C1.md": {
+      "bytes": 497,
+      "sha256": "f87546cc51c12cb44acf5a5403139b4e928522acfc2ecf6eee37217518a6fa7f"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2151824C1.md": {
+      "bytes": 591,
+      "sha256": "18e44cb65511b2505848c4c463ef358d0525343c7f97019d7d831ab679d759fc"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2242538C2.md": {
+      "bytes": 645,
+      "sha256": "e510846c155da144a3d138431e72e4187f54d6b28ca9be834e9b66d3b04a7d43"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2255043C1.md": {
+      "bytes": 601,
+      "sha256": "638683a7f926b12089c6e8fbe2362d7af8afa7c4447ccd805d59c1ee2a500976"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2264981C1.md": {
+      "bytes": 529,
+      "sha256": "a903dda7b29d31586890d59315ddfe8a0a4aed59010a6972d1aec3510df0cd73"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2317944C2.md": {
+      "bytes": 623,
+      "sha256": "11f9dae4ceac005749f884c7d6d19f580ada4e82b27a1f757bd574964c1fd2da"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2464360C1.md": {
+      "bytes": 465,
+      "sha256": "f8585772372c9ebf0b73c7ec1f8428d3f8ba21de14e30ecb3f616b523ad0c91c"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2521178C1.md": {
+      "bytes": 445,
+      "sha256": "fa778f8121c9023d1a0518d4ba4baab03218ae739632260457118c8bf7a12a92"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2529235C2.md": {
+      "bytes": 678,
+      "sha256": "ae792adfcd088c3d004a05ffeef5868e72dab5b8f44670e931bd2ea64e473ecc"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2569355C1.md": {
+      "bytes": 501,
+      "sha256": "67f9da668ed74120baae94411a4c90c76437b7909bada5b507f28ff545d402ed"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/RU2586139C1.md": {
+      "bytes": 763,
+      "sha256": "15a481fe9ff1f97fffb3f1784135381904ebb740c83226032ca24ded8bf5bd7d"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/SU1014818A1.md": {
+      "bytes": 559,
+      "sha256": "cae244c128736785d1592e3b6f13b40aece6c52b72aa32ec7110cac0e96e0907"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/SU1057417A1.md": {
+      "bytes": 717,
+      "sha256": "aefde8407891cbacf559e4aee6802a5f5613b89b5e8e159fc9e007371771c2d3"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/SU1502463A1.md": {
+      "bytes": 484,
+      "sha256": "7e1dcf3528c341478ef3f10b36983325db6cc598a7bf3c2197dea071ff4c1848"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/SU1555311A1.md": {
+      "bytes": 541,
+      "sha256": "d5b38d72a8511e3a782941ff2118fae6c752b66d23b09c192ffaab0244e01e73"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/UA57873C2.md": {
+      "bytes": 484,
+      "sha256": "7ce0ea1e60a8e50e2ef35cbd6f872c14c63e13a7ddd08308362540d5479fe7b5"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/UA58409C2.md": {
+      "bytes": 753,
+      "sha256": "947919f3b118c25e0bae0bffcd615f2bc006a9bb4ad58a86000b68f47d97fe76"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US10560987B2.md": {
+      "bytes": 1458,
+      "sha256": "16048ca8fa49ad25e1b99826d5ba8c1e7c87ffa786e664ae016d392eb75271ea"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US20020185411A1.md": {
+      "bytes": 540,
+      "sha256": "2cadd677ae02e5ff443ab32fb9d5c3aedb994db7f2e5fbc1b622428047e51b3c"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US20040195149A1.md": {
+      "bytes": 520,
+      "sha256": "3f0a7c29233379ae7071ddcc6a42a7a2be994ea7eedee14651191806c2cf6dce"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US20080017549A1.md": {
+      "bytes": 608,
+      "sha256": "d62da80b6317f6287c6e4a1e36a11828a5bffded3d7e5b9af56175be509f7bc8"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US2835605A.md": {
+      "bytes": 572,
+      "sha256": "a4e832c9e31257925be2928fff8a45c02fc0a6a32c72ef11b6a49386b39cdb33"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US3035932A.md": {
+      "bytes": 517,
+      "sha256": "3e1546f593a20b91dbadc0f31e68db462560217c0466c448cfc8a86e6a5cc435"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US3065094A.md": {
+      "bytes": 577,
+      "sha256": "d98419dc214590a07e1c83d48e1408a81cf30cb4b8899723e26f585c276e7ca5"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US3102041A.md": {
+      "bytes": 686,
+      "sha256": "a8fba4d9099d3fb453af8dd693e7e8d84f9e0174afc1cbe814b16606081ee60b"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4086156A.md": {
+      "bytes": 474,
+      "sha256": "a8a308f43c5e6c0c915bc78cd74eaeec863d2eccc06b6c98b03183e8dd8b6f78"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4188235A.md": {
+      "bytes": 549,
+      "sha256": "f5adf4b31f092aac2dc4308e099c60c9abd96e951ebcf4e81a34ceae18f33f06"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4339328A.md": {
+      "bytes": 690,
+      "sha256": "08d327787c0fdab2195992e6905a1bffb05991bde8d29428fe26f4fc4d7afab6"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4430193A.md": {
+      "bytes": 525,
+      "sha256": "e028b2ae2699b786bdd40637fbb03303ed066f8f203b35e056ad9ad2a4cdc89e"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4445996A.md": {
+      "bytes": 669,
+      "sha256": "784607ae660e95175fa817004360bdf8ac4e68c980fad5cce87cd8e0a232230d"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4613375A.md": {
+      "bytes": 626,
+      "sha256": "128bfa69ec1162a9dfe5fb6487cdd0ae8ef94d580eb956c822f5dd81ec1771ad"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4959139A.md": {
+      "bytes": 439,
+      "sha256": "1df6dbdc966ad31c602ff6a618dff02112faf291b905a3575c527a05c06dfc98"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US4961837A.md": {
+      "bytes": 509,
+      "sha256": "832e3d70bb04c88c9cc0b87140061d4fdd2a4f539b0e08aa12720115f7924002"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US5746906A.md": {
+      "bytes": 445,
+      "sha256": "5059acac1cdfd5944910f1f6224496327b1448ac35463854520a65480ff42a6a"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US6352637B1.md": {
+      "bytes": 600,
+      "sha256": "9bcd5d58c022e975315524f9fa8b5c98f31d75ec084f0aa1aeb24a044a34a029"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US7186357B2.md": {
+      "bytes": 649,
+      "sha256": "1b7e5e48f9b280b743ec1528e0a1b926e1ebc5fbc877f5c3a42af95fe58b79a8"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/US8580105B2.md": {
+      "bytes": 714,
+      "sha256": "565ec39a2491803b9ade127f8155c911d8791523a3d757fc47331eeff2382500"
+    },
+    "TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/WO2003029496A1.md": {
+      "bytes": 552,
+      "sha256": "ed9fabe94fb1adaded479fa6c9ab1aed63e031b34ed754f40cf0469c5d5aec23"
+    },
+    "TDRS-BOT-04-FORMULATION/BOT04_EXPERIMENTAL_EVIDENCE.jsonl": {
+      "bytes": 149324,
+      "sha256": "3adafd28ac323875c39769e756a7c8ce7c123882847544556bb640268f3e34ef"
+    },
+    "TDRS-BOT-04-FORMULATION/BOT04_FORMULATION_DATABASE.csv": {
+      "bytes": 91150,
+      "sha256": "84f53bb2f58de7e0ea7d21792700994d67ffd4b158d90bd0ff84c42cdbf6aae7"
+    },
+    "TDRS-BOT-04-FORMULATION/BOT04_SUBSTITUTION_MATRIX.csv": {
+      "bytes": 48056,
+      "sha256": "fd7d3ccd5bbbaa63af15e7451b4eadec0e734625e22993307680134df4456df9"
+    },
+    "TDRS-BOT-04-FORMULATION/BOT04_SUMMARY_REPORT.md": {
+      "bytes": 8210,
+      "sha256": "c59f67b36e4df568fa540efc9a614c5d0554f430633e8277feeac2a64584d47d"
+    },
+    "TDRS-BOT-04-FORMULATION/STATUS.json": {
+      "bytes": 275,
+      "sha256": "6fcac16a12706763515a87d34abbd01d748e5e252917ff6426c9fd5ef7841e0b"
+    },
+    "TDRS-BOT-04-FORMULATION/build_batch1.py": {
+      "bytes": 85670,
+      "sha256": "1975474ec79004895965c0a524e41feedbb67ee383ac76d1b9722a3c4d449f86"
+    },
+    "TDRS-BOT-04-FORMULATION/build_batch2_and_audit.py": {
+      "bytes": 30186,
+      "sha256": "cabd90f917cd6a0c157e258612ed52751137beed8509aa92a2e541d665169ebe"
+    },
+    "TDRS-BOT-04-FORMULATION/checkpoint.json": {
+      "bytes": 1409,
+      "sha256": "2746cb99f7d1e5036f31cf84b53cb17fd522571758a55946df0f4676f180b59c"
+    },
+    "TDRS-BOT-04-FORMULATION/checkpoints/checkpoint_01_baseline.json": {
+      "bytes": 1592,
+      "sha256": "623b37a4368d330f0f995598c7ef6752613cece2ad6bb9fde0a96f3f6685ae21"
+    },
+    "TDRS-BOT-05-PSD-BINDER/BOT05_BINDER_DATABASE.csv": {
+      "bytes": 36247,
+      "sha256": "b450390b7d568eb6cc480865a6a3bc810e372addaf7c08bd8b8b438846cd2bb2"
+    },
+    "TDRS-BOT-05-PSD-BINDER/BOT05_PARTICLE_SIZE.csv": {
+      "bytes": 56599,
+      "sha256": "158f21151f3a6350f60a85315ab50a7682c079e2fa339316cece2ff22fcf56af"
+    },
+    "TDRS-BOT-05-PSD-BINDER/BOT05_RHEOLOGY.csv": {
+      "bytes": 35546,
+      "sha256": "09e424adb99af3ad20459ec61d439f21825ab2f3281d32f9359d6243ee669ad3"
+    },
+    "TDRS-BOT-05-PSD-BINDER/BOT05_TECHNICAL_SUMMARY.md": {
+      "bytes": 16967,
+      "sha256": "82cf12c47803fdd8c1651efa923119cc89eb2cda8737552a491cf700994285e4"
+    },
+    "TDRS-BOT-05-PSD-BINDER/checkpoint.json": {
+      "bytes": 1729,
+      "sha256": "72282f227bdf57edf278f60a457cc82d590080686c98514c182fb76856cb0799"
+    },
+    "TDRS-BOT-05-PSD-BINDER/checkpoints/checkpoint_01_baseline_audit.json": {
+      "bytes": 4875,
+      "sha256": "2d3fb5551a45ca1a35c109d8445e7cb89a7262e825866d231fb4543699019209"
+    },
+    "TDRS-BOT-05-PSD-BINDER/checkpoints/checkpoint_01_baseline_audit.md": {
+      "bytes": 1665,
+      "sha256": "0011deaee4799e6cbf492027f53c6aa10a90e95f02f993e924e9ffc7322f90b4"
+    },
+    "TDRS-BOT-05-PSD-BINDER/checkpoints/checkpoint_final.json": {
+      "bytes": 2413,
+      "sha256": "83434a1ec6493ae7c431b1db18167ffe17134979231ff737a9fb9a386357a61c"
+    },
+    "TDRS-BOT-05-PSD-BINDER/checkpoints/checkpoint_wave2_final.json": {
+      "bytes": 1729,
+      "sha256": "72282f227bdf57edf278f60a457cc82d590080686c98514c182fb76856cb0799"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_ACCEPTANCE_SPECS_MATRIX.csv": {
+      "bytes": 84497,
+      "sha256": "bc991ca283bd8775f1536d496ca5078921e7588c24682522ca84edff178622cd"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_LAB_BAKING_PROTOCOLS.csv": {
+      "bytes": 7621,
+      "sha256": "3e7786a325bc419a7325049555ca7202dcc506f512d07b7cf839533ed270f1c5"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_LAB_METHODS.csv": {
+      "bytes": 14987,
+      "sha256": "abdd6bab32aa6713740dbb98a0a14aba4b712b3bb156d4dd89fcedfdd8ae6903"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_QC_EQUIPMENT.csv": {
+      "bytes": 12003,
+      "sha256": "3ff893f31950efdf82e519ffc77d71f990b65514b67a3c8baaca980df3269368"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_STANDARDS.csv": {
+      "bytes": 31548,
+      "sha256": "fa00210413732ea2be0de13ae18af72105bcab333138e95d4d97ff5941a6ec66"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/BOT06_SUMMARY.md": {
+      "bytes": 5678,
+      "sha256": "481cf398be61eba67b2e36c95778dc23ab865ef7a5c64e590b43e35161f5dc57"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/MANIFEST_SHA256.json": {
+      "bytes": 2866,
+      "sha256": "54eef6a181900085d0d874b8143a236cfeb2516a26082e35949dc4c77168582b"
+    },
+    "TDRS-BOT-06-LAB-STANDARDS/checkpoint.json": {
+      "bytes": 1167,
+      "sha256": "b77d950ed2b499898dd01e57986d6053798060cadf1840cc5d1338d496ddd513"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/06_CLAIMS_VS_VERIFIED_MEASUREMENTS.md": {
+      "bytes": 7741,
+      "sha256": "8c0e9489d22f2afe6bdc3b3547376b886db11320e05276b1912bf1f132553b61"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/BOT07_EQUIPMENT_DATABASE.csv": {
+      "bytes": 28270,
+      "sha256": "78cceea6734939ce99c4fa260377bf373dcc1dc8cc01606ba7e335498fe3e264"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/BOT07_INDUSTRIAL_CASES.csv": {
+      "bytes": 16779,
+      "sha256": "b194c82e1d955168e390e22bdff1b0758528785023c9bd70dd7c603fdb470b23"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/BOT07_PRODUCTION_LINES.csv": {
+      "bytes": 19122,
+      "sha256": "7bbec6509bcd13943f7ed7d8cad76688751d60615080fb0bea1ac735d78c43ab"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/EXECUTIVE_SUMMARY.md": {
+      "bytes": 7532,
+      "sha256": "742e55e03237496c5cceabd702adb8ce371104a3d13c5f00a35073c0925d38c8"
+    },
+    "TDRS-BOT-07-INDUSTRIAL-EQUIPMENT/checkpoint.json": {
+      "bytes": 877,
+      "sha256": "050d4567f17492ec445ed610c8d6b859ce1465a1a65aa2ec8807c3bdea401dab"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/01_FAILURE_CASES_MANUFACTURING.csv": {
+      "bytes": 20433,
+      "sha256": "58593756913e140f41ba68a246963d731a176fa69d026936378fb87b53794f4a"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/02_FAILURE_CASES_FURNACE_OPERATION.csv": {
+      "bytes": 32350,
+      "sha256": "0c8a1a4276b8e8e14f4c8984e1cb238ada6e065e853bc5e087f9520958d2dc57"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/03_FAILURE_CASES_COUPLED_OR_AMBIGUOUS.csv": {
+      "bytes": 12184,
+      "sha256": "c58b43c165519457f233a9bedd5779c3b75ff7061d22a7f5ea89f10019df8cc1"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/04_CORRECTIVE_ACTIONS.csv": {
+      "bytes": 28736,
+      "sha256": "68cfc20bc35ba8b46b3045b8c3c14afe68af3bc3aaecd744ae7b92960e3b9363"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/05_SOURCE_AUDIT_AND_EVIDENCE.csv": {
+      "bytes": 13943,
+      "sha256": "1233c72dd27a998236c53dbb2ec8d379f47698e65744bade29f30852f4a754dc"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/06_FAILURE_ANALYSIS_SYNTHESIS.md": {
+      "bytes": 20376,
+      "sha256": "c9b27c3f4c86031ffb45775711f6c4980c0b52ea96e1f52b6641a7c688390c75"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/07_MANIFEST_SHA256.json": {
+      "bytes": 2541,
+      "sha256": "2bdf4ba6191df1a01dacab184fced7b9544438f5ac2248f1f2d3b84ff6da304c"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_CORRECTIVE_ACTIONS.csv": {
+      "bytes": 28736,
+      "sha256": "68cfc20bc35ba8b46b3045b8c3c14afe68af3bc3aaecd744ae7b92960e3b9363"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_FAILURE_DATABASE.csv": {
+      "bytes": 66968,
+      "sha256": "1598a22aba932ab761f7d47b534d8a1279ed4915d0b40a27d3b498a01cb2356a"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoint.json": {
+      "bytes": 1156,
+      "sha256": "5b804c10ee3ba5aaa894a9fac1741e7bc350282abe222a25b37e79025b32025f"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoints/checkpoint_01.json": {
+      "bytes": 475,
+      "sha256": "46d5f57990a787c308f81229a890ef1c8973bcab1a38cdf8aa3a103a3189e7db"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoints/checkpoint_02.json": {
+      "bytes": 476,
+      "sha256": "6e6d119457729bb31302b1ed93ec27784ddd9268079b2f9bc5a7076d51b1567c"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoints/checkpoint_final.json": {
+      "bytes": 1021,
+      "sha256": "f5c621835f47f5d1fcc2bc59d8a9bac68bde042786e8d562c65ba9cae66f829f"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoints/checkpoint_wave2_01.json": {
+      "bytes": 831,
+      "sha256": "5c62160a01f6684237aecc746ee570c1cca119ad0aa7553ec7047a4cbd3cae3c"
+    },
+    "TDRS-BOT-08-FAILURE-ANALYSIS/checkpoints/checkpoint_wave2_final.json": {
+      "bytes": 1156,
+      "sha256": "5b804c10ee3ba5aaa894a9fac1741e7bc350282abe222a25b37e79025b32025f"
+    },
+    "TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_HISTORICAL_SOURCES.csv": {
+      "bytes": 32041,
+      "sha256": "388c513e55fb7b97399ef97d4ff80a72f87ec59868b2bdb6f6a92d7b83d85530"
+    },
+    "TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_TECHNICAL_FINDINGS.jsonl": {
+      "bytes": 46738,
+      "sha256": "d1f77812e6b326388f460ad9de3985a9ef3841f10601517deee2acc4ca9399aa"
+    },
+    "TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_TECHNICAL_SYNTHESIS.md": {
+      "bytes": 10691,
+      "sha256": "ff22a9f3dcaf7b1b3738ba4b78c7b06f2c0414f3b7eb2d68164db67b8392960e"
+    },
+    "TDRS-BOT-09-HISTORICAL-RESEARCH/MANIFEST_SHA256.json": {
+      "bytes": 1934,
+      "sha256": "718827d389af136414cf152768b5e6f41b89fb241ca6f89404404f19fb42f4d2"
+    },
+    "TDRS-BOT-09-HISTORICAL-RESEARCH/checkpoint.json": {
+      "bytes": 1715,
+      "sha256": "2a129d923008209a63db23ffc9412ae52399e4fe2f03afa534c8c9b419bf2915"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/AUDIT_SUMMARY.json": {
+      "bytes": 1841,
+      "sha256": "98e7fefb773eed322212b59d85db753138ffa2da5e83ddf827dd7d1847b44953"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_CORRECTED_REGISTRY.csv": {
+      "bytes": 1005885,
+      "sha256": "aad53310ba3eed34faf07700b8e04bec2f71f25316b8297d8bc0a75f813bf741"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_DUPLICATE_AUDIT.csv": {
+      "bytes": 26773,
+      "sha256": "242a0c6f8d119e6af7c36b8acc68957c6d578ace797c8a1e767aa68f65d08e4f"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_EVIDENCE_MAPPING.csv": {
+      "bytes": 34827,
+      "sha256": "4d939c9969b489474a6faa50908763bce1ec01fad5a27cbd9c1ab7c4f30b836f"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_PHASE02_CROSS_AUDIT.md": {
+      "bytes": 47932,
+      "sha256": "05c6b4d4f3147fd885a7e79dfcfd12fee33db5dce0b2bed4223d91c0dc056517"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_PHASE02_CROSS_DUPLICATES.csv": {
+      "bytes": 310257,
+      "sha256": "a794e1c126f8db2679c5975c6e8af7ddd5e78937698d80e8f22201eb967c26d1"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_QUALITY_REPORT.md": {
+      "bytes": 19169,
+      "sha256": "de83b124ae6f17fd6030bc1c7c516fed447994a07444864ebfa0a24d45b702d3"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/BOT10_UNRESOLVED_RECORDS.csv": {
+      "bytes": 10579,
+      "sha256": "11d0e7a47644f24441fd7dbe181f43f0010ff98e978728f9f14ea3c649d0b046"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoint.json": {
+      "bytes": 4945,
+      "sha256": "5d33977051595e0ff0c3c77e549c59dca75c902349a20c704bcc334859c88d35"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/wave2_audit_summary.json": {
+      "bytes": 195485,
+      "sha256": "4f298f554cd96cb75f64c0b51624575e75cda23c283deeaef4efa2986bd9584b"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/CHECKPOINT_01.json": {
+      "bytes": 1308,
+      "sha256": "b36513756fa08af613479263303f8daa1d2ffd80ad5c5dd80d37de1a41b7bb58"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/CHECKPOINT_02.json": {
+      "bytes": 1062,
+      "sha256": "18d9b6026107afbb2c372aa94abbac4b8e1792267aec00a8a87aea7726837255"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/CHECKPOINT_FINAL.json": {
+      "bytes": 1905,
+      "sha256": "b49f091ac53eefc40098253d796edbc8e8403b2a3db1117a3aecd3fcda948e79"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/SWEEP1_BOT10_PHASE02_CROSS_AUDIT.md": {
+      "bytes": 30738,
+      "sha256": "8ef2d48e2bb5852c1cdcd663fa0fce9fa28ecfd9f6957a25834fa91df9150258"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/SWEEP1_BOT10_PHASE02_CROSS_DUPLICATES.csv": {
+      "bytes": 237945,
+      "sha256": "4d9238865fadc4b64a3f762c80322414167a893e6cf28574e135f47f21d83075"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/checkpoints/SWEEP1_wave2_audit_summary.json": {
+      "bytes": 122233,
+      "sha256": "40c7f9b8e051fcd0c75e41dfe220e62cfc925a63ce12fcf898ece43fe49392cf"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/scripts/audit_pdfs.py": {
+      "bytes": 2229,
+      "sha256": "56ac3e290681b033a01e656be3c5c058878bc7dd473655066097730ca0480af2"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/scripts/run_wave2_cross_audit.py": {
+      "bytes": 72004,
+      "sha256": "b9ebf80dfb1eec4bad9e03b97c6f66c77c2c386d326e513a55aa18d17821988a"
+    },
+    "TDRS-BOT-10-DATA-AUDIT/scripts/verify_baseline.py": {
+      "bytes": 676,
+      "sha256": "439de2052f6fdcab2341d88cdb57f9e29fe657521b451085911dc8849e48b081"
+    }
+  }
+}
