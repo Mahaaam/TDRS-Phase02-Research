@@ -1,0 +1,650 @@
+Light Metals 2012 Edited by: Carlos E. Suarez
+TMS (The Minerals, Metals & Materials Society), 2012
+
+IMPROVEMENT OF ANODE PASTE QUALITY AND PERFORMANCE OF ALCOA LISTA
+Nils Einar Saue ', Jon Ola Ystgaard ], Jon-Inge Johannessen ', Markus W. Meier 2 , Raymond C. Perruchoud 2
+2
+
+1
+ALCOA Lista, P.O. Box 128,4552 Farsund, Norway
+R&D Carbon Ltd, P.O. Box 362, CH-3960 Sierre, Switzerland
+
+Keywords: Söderberg paste, process optimization, anode quality, anode problems, pot performance
+the bath temperature and increased bath temperature promoted
+dusting. Indeed, a very large bath temperature variation from 940 to
+1¼25 °C could be observed.
+
+Abstract
+ALCOA Lista has experienced a period with a very high number of
+anode problems, mainly occurring as spikes, hanging anode ends,
+leak in stud holes, vertical cracks and dusting. The anode problems
+hindered a planned amperage increase. A systematic plant audit
+conducted by R&D Carbon revealed clear root causes that were
+responsible for the anode problems. The plant management and
+operation team swiftly implemented the recommendations of the
+plant audit and subsequent plant optimization. The major actions
+included a mixer revamp and adaptations of recipe formulation and
+mixing conditions. Today, the number of anode problems is down
+to 20 per week (2.4 per week in potroom 3). The major actions are
+discussed in this document, which had a significant impact on the
+plant performance figures (current efficiency, carbon consumption,
+energy consumption and bubble noise) that eventually allowed a
+substantial increase of the line current from 120 to 128.5 kA.
+
+The following performance figures defined the status quo in 2009,
+when the problems were peaking:
+-
+
+Line current:
+113 kA
+Current efficiency:
+87.5 %
+Carbon consumption: 540 kgC/tAl
+Anode problems:
+0.050/potday
+100/week
+Bubble noise:
+low
+Energy consumption: 18.0kWh/kg
+
+The findings of the audit, the remedies to improve the anode quality
+and the influence on the anode performance are presented in this
+document.
+
+Introduction
+
+Findings of the Plant Audit
+
+ALCOA Lista (formerly Elkem Aluminium Lista) is located in the
+South of Norway and started up its production in 1971 with 276 pots
+in 2 potlines (3 potrooms) using VS Söderberg technology. In recent
+years all cells have been upgraded with a closed point feeding
+system, which has increased the capacity and reduced greenhouse
+gas emissions. Today the smelter has a nominal capacity of 96¼00
+tpa.
+
+R&D Carbon has conducted a systematic audit of the carbon plant
+and the anode performance. A key element of the audit was to
+follow the material stream from the anode raw material intake to the
+potrooms and take samples at every relevant processing step. These
+samples were analysed in the laboratory of R&D Carbon for the
+relevant properties. The comparison of these properties with a vast
+database allowed to judge each processing step in relation to the
+worldwide average and benchmark. As a consequence, the potential
+for improvement could be quantified for every relevant processing
+step.
+
+In 2008 the smelter started to experience a severe crisis with an
+excessive occurrence of anode problems that peaked in 2009. The
+main problems were:
+
+The key findings drawn from the audit are discussed hereafter.
+— Spikes
+— Hanging anode end
+— Leak in stud holes
+— Vertical cracks
+— Dusting
+
+Anode Raw Materials
+ALCOA Lista alternately uses two types of calcined petroleum coke
+that exhibit different key characteristics. Coke A is a rather coarse
+and dense material, while coke B exhibits just opposite
+characteristics. In spite of this, both coke types are principally
+suitable to produce a high quality anode paste.
+
+R&D Carbon was requested to carry out an audit of the carbon plant
+and the anode performance of ALCOA Lista to investigate the root
+cause(s) of the anode problems.
+
+The two pitch types being used are compatible with each other and
+also allow producing a high quality anode paste.
+
+The audit revealed that the anode quality and pot conditions were
+interrelated with each other with severe vicious circles, as
+experienced elsewhere [1]. The presence of carbon dust increased
+
+1159
+
+Hence in contrast to other experience [2] the direct influence of the
+raw material quality as a root cause of the anode problems of
+ALCOA Lista can be excluded.
+
+Table I: Anode quality of ALCOA Lista in 2008
+and worldwide typical Söderberg range
+Property
+
+Unit
+
+Anode Paste Production
+Three areas with a need for improvement could be identified:
+Mixing Energy: A low net mixing energy of 0.6 kWh/t (vs. typically
+3 kWh/t) was identified, which has a deleterious effect on the
+resulting paste quality and anode performance in the pots.
+The condition of the continuous BUSS kneader was considered as
+the main bottleneck in the entire anode production. It was decided
+to refurbish the kneader with top priority to improve the anode
+quality.
+Dry Aggregate Preparation and Recipe Formulation: The three
+fractions (coarse 10 - 3.15 mm, intermediate 3.15 - 0.35 mm, fines
+2'600 Blaine) were not balanced. The maximum grain size of the
+coarsefractionwas identified as being too large, the intermediate
+sizing range too big and thefinesfractionbeing too coarse.
+
+App. density green kg/dm3
+Flowability
+App. density baked kg/dm3
+Spec, electr. resist. ìÙçé
+Flexural strength
+MPa
+Thermal conduct. W/mK
+Air permeability
+nPm
+C02 reactivity residue %
+Air reactivity residue
+%
+
+Alcoa Lista Worldwide typical
+Avg.
+
+2ó
+
+Avg.
+
+2ó
+
+1.58
+1.12
+1.41
+79
+7.5
+2.4
+30
+82.6
+56.8
+
+0.02
+0.03
+0.04
+6
+1.2
+0.5
+40
+6.3
+7.7
+
+1.57- 1.64
+1.05-1.25
+1.44-1.52
+62-70
+7-11
+2.6-3.4
+8-18
+80-92
+70-90
+
+0.01
+0.05
+0.03
+4.5
+3.0
+0.3
+15
+7.0
+7.5 |
+
+Refurbishment of Kneader and Process Optimization
+
+R&D Carbon recommended to re-define the sizing of the coarse
+fraction to 6.0 - 2.0 mm and the intermediate fraction to 2.0 - 0.0
+mm.
+
+The refurbishment of the kneader (BUSS K500KE-7D) required the
+complete replacement and modernization of the main shaft with
+improved geometry and design (see figure 1). Additionally an
+automatedflapgate was installed. With the modernized kneader the
+paste plant was ready for the stepwise optimization of all relevant
+processing parameters.
+
+Fines Circuit: Thefinescircuit consists of a horizontal overflow ball
+mill and a dynamic classifier. The rotor speed of the classifier is
+kept constant and not used to vary the product fineness.
+It was concluded that the fines circuit needed to be addressed
+specifically prior to a process optimization.
+Anode Quality
+The following selected key properties were measured on the anode
+paste and the pilot electrode after baking at Ã000 °C for 5 hours, as
+shown in table I.
+Compared to the worldwide typical range, most key properties were
+substandard and needed improvement. Due to the severity of the
+anode problems in the pots and the clear assessment of the current
+situation with the specific identification of the responsible
+bottlenecks, ALCOA Lista decided to refurbish the continuous
+kneader by the original supplier BUSS AG and pursue the
+optimization of the paste plant with the technical assistance of R&D
+Carbon.
+
+Figure 1: Refurbished BUSS kneader with reduced shearing gap
+for Söderberg application and automated flap gate
+
+1160
+
+In a first plant capability test, the main goal was to see the influence
+ofparameters such as recipe formulation, dry aggregate temperature,
+throughput and flap gate position on the specific mixing energy. As
+a consequence of these trials the specific net mixing energy could be
+increased from 1.8 up to 3.4 kWh/t, which had a positive effect on
+the resulting paste quality.
+
+Validation of Improved Paste Quality
+and Evolution of Performance in Pots
+In the first half of 2008 the pot rooms at ALCOA Lista were
+operated at a record high line load of 128.5 kA (average for both
+lines), after years of increasing in small steps. The number of anode
+problems had slowly increased, but from May 2008 the problems
+jumped to a higher level. To counteract, the line load was reduced
+to 125 kA, while the number of anode problems stabilized at 60 per
+week. Even lowering the line load to 113 kA (due to the worldwide
+financial crisis) did not help to reduce the number of anode
+problems. In fact, the frequency continued to increase to a record
+high of 100 anode problems per week during several months in
+2009. When the markets were improving, the line load was again
+stepwise increased, but was hindered to increase above 120 kA due
+to the severe anode situation.
+
+In a second plant capability test, the limitations of the ball mill were
+quantified. In particular the influence of the classifier speed and the
+secondary air on the fines fineness was checked. With the purpose
+to produce a paste with a high binding force of the binder matrix, the
+fines fineness was increased up to 4¼00 Blaine. As the kneader is
+designed for a considerably higher throughput than the actual
+throughput of 13.0 t/h, the ball mill turned out to be a bottleneck for
+the planned process optimization.
+On behalf of the third plant test the actual dynamic process
+optimization (DPO) was conducted in late October 2010 according
+to the methodology described in [3]. Three optimization targets were
+investigated during the trials:
+-
+
+After the improvements had been implemented in the paste plant, the
+anode performance gradually improved to a very good condition
+which is sustained even at a level close to record high line load.
+It takes the paste 13 to 15 weeks to reach from the anode top the
+bottom operating surface. However, it took about one year of pot
+operation with improved paste quality (ca 4 baking cycles) to reach
+stable pot performance with a low frequency of 20 anode problems
+per week (eg 0.01 anode problems per potday).
+
+Variation of the fines content with standard fines (3'400 Blaine)
+Variation of fines content with finer fines (4' 100 Blaine)
+Fine tuning of thermal conditions
+
+During these trials the specific net mixing energy could be increased
+from 2.0 to 3.1 kWh/t. As already expected during the plant
+capability test, the DPO trials were largely limited by the production
+capacity of the ball mill. Nevertheless, compared to the starting
+point in 2008 a massive improvement of the paste quality could be
+obtained with 3'400 Blaine, as shown in table II.
+
+The figures 2 to 7 show how the anode paste quality influenced the
+number of anode problems, paste consumption, current efficiency,
+specific energy consumption, partially line load and bubble noise.
+
+Number of Anode Problems
+
+Table II: Improvement of anode quality
+from 2008 to 2010 (DPO)
+
+0.06
+
+Unit
+
+2008
+
+DPO in 2010 |
+
+kg/dm3
+App. density baked
+Spec, electr. resistance ìÙéç
+Flexural strength
+MPa
+Thermal conductivity W/mK
+Air permeability
+nPm
+C02 reactivity residue
+%
+Air reactivity residue
+%
+
+1.41
+79
+7.5
+2.4
+30
+82.6
+56.8
+
+1.519
+63
+11.1
+3.6
+12.5
+82.2
+
+Property
+
+68.4
+
+100
+
+i
+
+0.05
+
+M
+
+-
+
+r
+
+~w~\~ f —K V " H " *
+
+S3 6 0
+
+O.
+
+40
+20
+
+-
+
+ft - f —
+
+1- Y r l ~y\
+
+_!
+
+!
+
+-t
+
+1
+
+10.04 j .
+1 0.03
+
+r
+
+v.
+
+r *·-%Á- - -I 0.01
+0.00
+
+1 3 5 7 9
+2008
+
+1
+
+11 1 3 5 7 9
+2009
+
+11 1 3 5 7 9
+2010
+
+11
+
+1 3 5 7 9
+2011
+
+Figure 2: Anode problems per week and potday
+monthly data 2008-2011
+
+Based on the sound test results it was safe to implement the findings
+of the DPO trials into the routine production which allowed to
+validate the improved paste quality on full scale in the reduction
+pots.
+
+1161
+
+f
+
+&
+
+1 0.02 *
+
+Line Load (Average of Both Lines) [kA]
+
+Anode Paste Consumption [kg/ton]
+
+I
+
+I
+
+I
+
+r
+
+J_»_ _l
+a
+
+-A
+
+I
+
+\ ^
+
+(
+
+510
+490
+
+1 3 5 7 9
+
+11 1 3 5 7 9
+
+11 1 3 5 7 9
+
+2008
+
+2009
+
+2010
+
+11
+
+1 3 5 7 9
+2011
+
+Figure 3: Anode paste consumption
+monthly data 2008-2011
+
+Figure 6: Line load (average of both lines)
+monthly data 2008-2011
+
+Current Efficiency [%]
+
+Bubble Noise [Normalized Values]
+
+J
+
+1
+
+L _
+
+4
+
+J
+
+i
+
+4
+
+•
+
+i
+
+L _
+
+i
+
+7
+
+J
+
+,,/N '
+
+|
+
+|
+
+!
+
+1
+
+86
+1 3 5 7 9
+
+11 1 3 5 7 9
+
+2008
+
+2009
+
+11 1 3 5 7 9
+
+11
+
+1 3 5 7 9
+
+2010
+
+2011
+
+Figure 4: Current efficiency monthly data 2008 - 2011
+
+17.0
+16.5
+16.0
+
+11 1 3 5 7 9
+
+2008
+
+2009
+
+11 1 3 5 7 9
+
+11 1 3 5 7 9
+
+2009
+
+2010
+
+11
+
+1 3 5 7 9
+2011
+
+The bubble noise is a good indicator of the condition of the anode
+bottom surface [4, 5]. Figure 7 shows two lines that indicate
+different levels for low, intermediate and high bubble noise. At
+ALCOA Lista the bubble noise is interpreted as follows:
+
+^Ä^|
+1 3 5 7 9
+
+11 1 3 5 7 9
+
+2008
+
+Figure 7: Normalized average bubble noise
+monthly data 2008-2011
+
+Specific Energy Consumption [kWh/t]
+
+17.5
+
+1 3 5 7 9
+
+11
+
+1 3 5 7 9
+
+2010
+
+Low: Poor anode quality with large cracks and cavities
+Intermediate: Acceptable, but periodically problematic anode
+quality
+High: Excellent anode quality; small excursions of the anode
+quality or pot operation do not automatipally create anode
+problems.
+
+2011
+
+The figure 7 shows the impressive improvement of the bubble noise
+for the past 9 months to a level 2 times higher than during the crisis.
+The latest drop may indicate that with the actual line current an even
+superior anode quality is required.
+
+Figure 5: Energy consumption DC in pot rooms
+monthly data 2008-2011
+
+In addition to all improvements of the anode paste, the operation of
+resetting the anode stubs in the pots was improved in 2010. This also
+had a positive influence on the overall anode performance.
+
+1162
+
+The accumulated changes made to the anode paste resulted in a
+different visual appearance of the anode top. A paste produced to a
+given viscosity target appears visually drier on the anode top today
+than the same viscosity did before. A new challenge is therefore to
+adjust the rules and targets for anode top control in such a way that
+the right viscosity is produced to give optimal results for the baked
+anodes.
+
+[5] Kjell Kalgraf, Marianne Jensen, Tor Bjarne Pedersen, "Theory
+of Bubble Noise, Bath Height and Anode Quality", Light Metals
+2007, 357 - 361
+
+Conclusions
+The close collaboration between the dynamic management and its
+technical team of ALCOA Lista with R&D Carbon was a key factor
+to not only overcome the severe crisis, but also to reach performance
+figures that are near worldwide benchmark.
+The systematic methodology of the plant audit and the
+target-oriented investment in hardware modernization followed by
+the dynamic process optimization has turned out to be very efficient.
+The anode quality and performance in the pots could be improved
+dramatically:
+-
+
+Anode problems: from 100 to 20 per week (average of all pots)
+and to 2.4 per week in potroom 3
+Anode paste consumption: from 540 to 485 kgC/tAl
+Current efficiency: from 87.5 to 90.5 %
+Energy consumption: from 18.0 to 16.8 kWh/t
+Bubble noise: doubled
+
+The massive improvement of these performance figures allowed to
+increase the line load from 120 to 128.5 kA. The aluminium
+production cost could be decreased significantly, which has led to a
+very attractive payback time of the entire project. The combined
+boost of the line load and current efficiency increase the metal
+production by 10 %, which corresponds to 9¼00 tpa.
+In order to realize further optimization potential, options to alleviate
+the bottleneck of the fines production will be investigated.
+
+References
+[1] Rui Oyama Homma, "Anode Improvements at Alean Brazil's
+HSS Potlines", Light Metals 2000, 437 - 441
+[2] Alexandre Gomes, "Ways to Improve VS Dry Anode
+Performance", Light Metals 1999, 497 - 502
+[3] Raja Javed Akhtar, Saleh Ahmad Rabba, Markus W. Meier,
+"Dynamic Process Optimization in Paste Plant", Light Metals
+2006, 571 - 575
+[4] Marianne Jensen, Tor Bjarne Pedersen, Kjell Kalgraf, "Bubble
+Noise from Soderberg Pots", Light Metals 2007, 353 - 356
+
+1163
+
+
