@@ -1,0 +1,31 @@
+{
+  "checkpoint_id": "CHECKPOINT_02",
+  "bot_id": "TDRS-BOT-10-DATA-AUDIT",
+  "timestamp_tehran": "2026-12-25, 16:44:32 UTC+3:30",
+  "stage": "WORKSTREAMS_A_B_C_D_E_F_ANALYSIS_COMPLETE",
+  "key_counts": {
+    "master_registry_records": 472,
+    "raw_source_records": 529,
+    "duplicate_register_rows": 57,
+    "formulation_rows_total": 297,
+    "formulation_rows_missing_id": 70,
+    "formulation_rows_recovered": 70,
+    "direct_pdf_links_rows": 159,
+    "direct_pdf_links_distinct_urls": 157,
+    "on_disk_pdfs_total": 124,
+    "on_disk_pdfs_valid": 109,
+    "on_disk_pdfs_html_or_corrupt": 15,
+    "on_disk_pdfs_exact_dup_groups": 13,
+    "unique_standard_codes_found": 94,
+    "formulation_rows_with_basis_issues": 151
+  },
+  "remaining": [
+    "Generate BOT10_EVIDENCE_MAPPING.csv",
+    "Generate BOT10_DUPLICATE_AUDIT.csv",
+    "Generate BOT10_CORRECTED_REGISTRY.csv",
+    "Generate BOT10_UNRESOLVED_RECORDS.csv",
+    "Generate BOT10_QUALITY_REPORT.md",
+    "Verify baseline SHA-256 against 19_MANIFEST_SHA256.json",
+    "Save final checkpoint.json"
+  ]
+}
