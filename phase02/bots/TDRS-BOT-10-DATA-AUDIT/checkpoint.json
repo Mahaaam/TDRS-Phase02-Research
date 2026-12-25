@@ -1,0 +1,131 @@
+{
+  "bot_id": "TDRS-BOT-10-DATA-AUDIT",
+  "coordinator": "TDRS-MASTER-02",
+  "completed_at_tehran": "2026-12-25, 16:48:43 UTC+3:30",
+  "baseline_integrity": {
+    "checked": 18,
+    "mismatches": [],
+    "passed": true
+  },
+  "counts": {
+    "master_registry_rows": 472,
+    "unique_documents_after_dedup": 465,
+    "newly_detected_registry_duplicates": 7,
+    "existing_duplicate_register_rows": 57,
+    "existing_duplicate_register_false_positives": 0,
+    "formulation_rows_total": 297,
+    "formulation_missing_ids": 70,
+    "formulation_missing_ids_recovered": 70,
+    "formulation_missing_ids_unrecoverable": 0,
+    "direct_pdf_links_rows": 159,
+    "direct_pdf_links_distinct_urls": 157,
+    "on_disk_pdfs_total": 124,
+    "on_disk_pdfs_valid": 109,
+    "on_disk_pdfs_html_error": 14,
+    "on_disk_pdfs_corrupt": 1,
+    "on_disk_pdfs_exact_dup_groups": 13,
+    "patent_family_rows": 120,
+    "patent_families_grouped_in_baseline": 0,
+    "patent_families_actual_max": 118,
+    "unique_standard_codes": 94,
+    "critical_standard_errors": 3,
+    "formulation_rows_with_basis_issues": 151,
+    "unresolved_records_logged": 34
+  },
+  "deliverables": [
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_CORRECTED_REGISTRY.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_EVIDENCE_MAPPING.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_DUPLICATE_AUDIT.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_UNRESOLVED_RECORDS.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_QUALITY_REPORT.md",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/checkpoint.json",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/AUDIT_SUMMARY.json"
+  ],
+  "checkpoint_id": "CHECKPOINT_FINAL",
+  "status": "COMPLETED",
+  "wave2": {
+    "sweep": "SWEEP_2_FINAL",
+    "timestamp_tehran": "2026-12-25 17:24:15 +03:30",
+    "status": "WAVE2_COMPLETE",
+    "wave1_sha256_verified": true,
+    "peer_bots_completed_count": 9,
+    "peer_bots_in_progress": [],
+    "counts": {
+      "total_cross_duplicates_logged": 653,
+      "by_scope": {
+        "CROSS_BOT": 194,
+        "PATENT_FAMILY_OVERLAP": 6,
+        "PHASE02_VS_PHASE01": 346,
+        "INTRA_BOT": 37,
+        "DUPLICATE_FORMULATION": 70
+      },
+      "phase02_vs_phase01_breakdown": {
+        "expected_enrichment": 116,
+        "claimed_new_overlap": 12,
+        "unflagged_overlap": 222
+      },
+      "schema_findings": 1,
+      "deprecated_phase01_id_citations": 5,
+      "orphan_phase01_id_citations": 42,
+      "url_http_flags": 38,
+      "malformed_doi_flags": 0,
+      "year_range_flags": 0,
+      "iso14428_mentions": 11,
+      "iso14428_properly_caveated": 6,
+      "iso14428_needs_review": 5,
+      "aluminium_hygiene_flags": 1,
+      "wave1_typo_regressions": 2,
+      "numerical_flags": 30
+    },
+    "deliverables": [
+      "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_PHASE02_CROSS_DUPLICATES.csv",
+      "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/BOT10_PHASE02_CROSS_AUDIT.md",
+      "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/scripts/run_wave2_cross_audit.py",
+      "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/wave2_audit_summary.json"
+    ],
+    "sweep1_snapshot_preserved_in": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-10-DATA-AUDIT/checkpoints/SWEEP1_*",
+    "sweep2_manual_adjudication": {
+      "claimed_new_overlaps_phase01": {
+        "BOT-04": [
+          "BOT04-US4534951A->A08-032",
+          "BOT04-CN105590661B->A02-008 (kind variant)",
+          "BOT04-CN105655003A->A02-002",
+          "BOT04-CN119008074A->A02-018",
+          "BOT04-WALKER-1966->A03-021",
+          "BOT04-BAZHIN-2023->A05-011"
+        ],
+        "BOT-08": [
+          "WEB-006->A09-037",
+          "WEB-007->A04-062",
+          "WEB-008->A04-061",
+          "WEB-009->A04-060",
+          "WEB-010->A05-005",
+          "WEB-012->A09-012"
+        ]
+      },
+      "iso14428_confirmed_misapplications": [
+        "BOT07_EQUIPMENT_DATABASE.csv:33",
+        "BOT09_TECHNICAL_FINDINGS.jsonl:11 (BOT09-TF-011)",
+        "BOT09_TECHNICAL_SYNTHESIS.md:30"
+      ],
+      "iso14428_review_false_positives": [
+        "BOT06_SUMMARY.md:11",
+        "BOT06_SUMMARY.md:19"
+      ],
+      "aluminium_flag_false_positive": "BOT04 B04-078 (prebaked anode slotting powder used as aggregate; tested per YB/T 4448-2014)",
+      "bot04": {
+        "formulation_rows": 82,
+        "jsonl_rows": 82,
+        "substitution_pairs": 105,
+        "series": 15,
+        "adjacent_formulation_rows": 19,
+        "mixed_basis_substitution_pairs": 8,
+        "duplicate_formulation_vs_phase01_sources": 19
+      },
+      "orphan_id_citations": {
+        "row_level": 42,
+        "unique_bot_id_pairs": 20
+      }
+    }
+  }
+}
