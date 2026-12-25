@@ -1,0 +1,46 @@
+{
+  "agent": "TDRS-BOT-03-INTERNATIONAL-PATENTS",
+  "wave": 2,
+  "status": "completed",
+  "updated_at": "2026-12-25 17:08:43 +0330",
+  "totals": {
+    "total_patents": 52,
+    "wave1_patents_preserved": 27,
+    "wave2_patents_added": 25,
+    "phase01_enriched_total": 17,
+    "phase01_enriched_wave1": 6,
+    "phase01_enriched_wave2_delta": 11,
+    "new_families_total": 35,
+    "new_families_wave1": 21,
+    "new_families_wave2_delta": 14,
+    "worked_examples_total": 136,
+    "worked_examples_wave1": 74,
+    "worked_examples_wave2_delta": 62,
+    "new_family_baseline_overlaps": 0
+  },
+  "jurisdictions_total": {
+    "US": 19,
+    "RU": 14,
+    "KR": 3,
+    "UA": 2,
+    "NO": 2,
+    "JP": 2,
+    "EP": 4,
+    "WO": 1,
+    "BR": 1,
+    "SU": 4
+  },
+  "jurisdictions_wave2_delta": {
+    "US": 13,
+    "RU": 5,
+    "SU": 4,
+    "EP": 2,
+    "JP": 1
+  },
+  "files": {
+    "csv": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-03-INTERNATIONAL-PATENTS/BOT03_INTERNATIONAL_PATENTS.csv",
+    "jsonl": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-03-INTERNATIONAL-PATENTS/BOT03_WORKED_EXAMPLES.jsonl",
+    "summary": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-03-INTERNATIONAL-PATENTS/00_INTERNATIONAL_PATENTS_SUMMARY.md",
+    "patents_dir": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-03-INTERNATIONAL-PATENTS/patents/"
+  }
+}
