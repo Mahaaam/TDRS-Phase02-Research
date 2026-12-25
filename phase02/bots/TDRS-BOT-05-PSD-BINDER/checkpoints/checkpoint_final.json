@@ -1,0 +1,61 @@
+{
+  "agent": "TDRS-BOT-05-PSD-BINDER",
+  "timestamp_tehran": "2026-12-25 16:51:21 +03:30",
+  "phase": "COMPLETE - All Phase 02 Deliverables Built, Hashed & Verified",
+  "status": "completed",
+  "row_counts": {
+    "BOT05_PARTICLE_SIZE_csv": 50,
+    "BOT05_BINDER_DATABASE_csv": 35,
+    "BOT05_RHEOLOGY_csv": 30,
+    "total_structured_rows": 115
+  },
+  "domain_breakdown": {
+    "BOT05_PARTICLE_SIZE": {
+      "A1": 10,
+      "A2": 34,
+      "C_ADJACENT_TRANSFER": 6
+    },
+    "BOT05_BINDER_DATABASE": {
+      "A1": 10,
+      "A2": 18,
+      "C_ADJACENT_TRANSFER": 7
+    },
+    "BOT05_RHEOLOGY": {
+      "A1": 9,
+      "A2": 17,
+      "C_ADJACENT_TRANSFER": 4
+    },
+    "total": {
+      "A1": 29,
+      "A2": 69,
+      "C_ADJACENT_TRANSFER": 17
+    }
+  },
+  "sha256": {
+    "BOT05_PARTICLE_SIZE.csv": "7cb732e1c521bda323cf034e9462e07a2e0a3143956079042b02fce2e18f68a7",
+    "BOT05_BINDER_DATABASE.csv": "5d8aa95ebb1d5583e9a94e29d11b58f9552a29f318ca4efdbe78353ab61139ea",
+    "BOT05_RHEOLOGY.csv": "a4a4eba9c84dc4642546c3c2be236353f537ebb34e18fc554e41b968cba876db"
+  },
+  "pdfs_parsed": [
+    "/workspace/a06r2/pdf/skjeldestad.pdf",
+    "/workspace/a06r2/pdf/holm.pdf",
+    "/workspace/a06r2/pdf/coutouly.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXI_769-Bullon.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/InfaconXV_P131-088-Eidet.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/NML_6018.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/agent07_pdfs/NML_9.01.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/raw/pdfs_a03/nml_3172.pdf",
+    "/workspace/TDRS_EMERGENCY_RESEARCH/pdfs/gostr70859-2023.pdf",
+    "https://www.pyrometallurgy.co.za/InfaconX/058.pdf",
+    "https://icsoba.org/assets/files/publications/2016/CB04.pdf",
+    "https://www.maths.ox.ac.uk/system/files/attachments/Lay_Report_Kamilova_Elkem_final.pdf",
+    "https://www.mdpi.com/2227-9717/15/1/8"
+  ],
+  "deliverables": [
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/BOT05_PARTICLE_SIZE.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/BOT05_BINDER_DATABASE.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/BOT05_RHEOLOGY.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/BOT05_TECHNICAL_SUMMARY.md",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-05-PSD-BINDER/checkpoint.json"
+  ]
+}
