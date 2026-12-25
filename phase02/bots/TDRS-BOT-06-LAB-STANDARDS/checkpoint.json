@@ -1,0 +1,42 @@
+{
+  "bot": "TDRS-BOT-06-LAB-STANDARDS",
+  "stage": "wave2_completed",
+  "updated_at_tehran": "2026-12-25T16:54:00+03:30",
+  "status": "completed",
+  "wave1_files_unchanged": true,
+  "baseline_untouched": true,
+  "deliverables": {
+    "BOT06_STANDARDS.csv": {
+      "rows": 39,
+      "columns": 14,
+      "wave": 1
+    },
+    "BOT06_LAB_METHODS.csv": {
+      "rows": 12,
+      "columns": 11,
+      "wave": 1
+    },
+    "BOT06_QC_EQUIPMENT.csv": {
+      "rows": 17,
+      "columns": 10,
+      "wave": 1
+    },
+    "BOT06_ACCEPTANCE_SPECS_MATRIX.csv": {
+      "rows": 266,
+      "columns": 10,
+      "wave": 2
+    },
+    "BOT06_LAB_BAKING_PROTOCOLS.csv": {
+      "rows": 8,
+      "columns": 15,
+      "wave": 2
+    }
+  },
+  "wave2_notes": [
+    "YB/T 5054-2015 is carbon-paste specimen preparation (incl. lab baking), not an ECA specification",
+    "YB/T 5289-2017 is the electrode-paste elongation test method, not a raw-material specification",
+    "GOST R 70859-2023 Table 1 row 4 prints unit Ом·м where values are μΩ·m",
+    "GOST 10200-83 QI limits verified as 7/8/10/12 for А/Б/Б1/В",
+    "YB/T 4600-2018 and YB/T 4448-2014 grade limits paywalled"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "bot": "TDRS-BOT-06-LAB-STANDARDS",
+  "generated_at_tehran": "2026-12-25T16:54:00+03:30",
+  "row_counts": {
+    "BOT06_STANDARDS.csv": 39,
+    "BOT06_LAB_METHODS.csv": 12,
+    "BOT06_QC_EQUIPMENT.csv": 17,
+    "BOT06_ACCEPTANCE_SPECS_MATRIX.csv": 266,
+    "BOT06_LAB_BAKING_PROTOCOLS.csv": 8
+  },
+  "wave1_hash_check": {
+    "BOT06_STANDARDS.csv": "unchanged (fa002104...)",
+    "BOT06_LAB_METHODS.csv": "unchanged (abdd6bab...)",
+    "BOT06_QC_EQUIPMENT.csv": "unchanged (3ff893f3...)",
+    "BOT06_SUMMARY.md": "unchanged (481cf398...)"
+  },
+  "baseline_check": "/workspace/TDRS_EMERGENCY_RESEARCH/ unchanged (4310 files, sha256sum -c passed)",
+  "files": {
+    "BOT06_STANDARDS.csv": {
+      "sha256": "fa00210413732ea2be0de13ae18af72105bcab333138e95d4d97ff5941a6ec66",
+      "bytes": 31548,
+      "mtime_tehran": "2026-12-25 16:46:16.461133038 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_STANDARDS.csv"
+    },
+    "BOT06_LAB_METHODS.csv": {
+      "sha256": "abdd6bab32aa6713740dbb98a0a14aba4b712b3bb156d4dd89fcedfdd8ae6903",
+      "bytes": 14987,
+      "mtime_tehran": "2026-12-25 16:47:46.504673213 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_LAB_METHODS.csv"
+    },
+    "BOT06_QC_EQUIPMENT.csv": {
+      "sha256": "3ff893f31950efdf82e519ffc77d71f990b65514b67a3c8baaca980df3269368",
+      "bytes": 12003,
+      "mtime_tehran": "2026-12-25 16:47:46.524673090 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_QC_EQUIPMENT.csv"
+    },
+    "BOT06_SUMMARY.md": {
+      "sha256": "481cf398be61eba67b2e36c95778dc23ab865ef7a5c64e590b43e35161f5dc57",
+      "bytes": 5678,
+      "mtime_tehran": "2026-12-25 16:47:46.548672942 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_SUMMARY.md"
+    },
+    "BOT06_ACCEPTANCE_SPECS_MATRIX.csv": {
+      "sha256": "bc991ca283bd8775f1536d496ca5078921e7588c24682522ca84edff178622cd",
+      "bytes": 84497,
+      "mtime_tehran": "2026-12-25 16:53:18.406497046 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_ACCEPTANCE_SPECS_MATRIX.csv"
+    },
+    "BOT06_LAB_BAKING_PROTOCOLS.csv": {
+      "sha256": "3e7786a325bc419a7325049555ca7202dcc506f512d07b7cf839533ed270f1c5",
+      "bytes": 7621,
+      "mtime_tehran": "2026-12-25 16:53:33.450490095 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/BOT06_LAB_BAKING_PROTOCOLS.csv"
+    },
+    "checkpoint.json": {
+      "sha256": "b77d950ed2b499898dd01e57986d6053798060cadf1840cc5d1338d496ddd513",
+      "bytes": 1167,
+      "mtime_tehran": "2026-12-25 16:53:43.494482109 +0330",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-06-LAB-STANDARDS/checkpoint.json"
+    }
+  }
+}
