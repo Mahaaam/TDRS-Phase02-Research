@@ -1,0 +1,37 @@
+{
+  "bot_id": "TDRS-BOT-08-FAILURE-ANALYSIS",
+  "timestamp_tehran": "2026-12-25 16:54:48 +03:30",
+  "stage": "checkpoint_wave2_final_verified_complete",
+  "status": "COMPLETED_WAVE_2",
+  "wave1_preserved": {
+    "cases": 34,
+    "actions": 35,
+    "sources": 28
+  },
+  "wave2_delta": {
+    "cases": 14,
+    "actions": 16,
+    "sources": 8
+  },
+  "final_totals": {
+    "BOT08_FAILURE_DATABASE": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_FAILURE_DATABASE.csv",
+      "rows": 48,
+      "manufacturing_paste": 16,
+      "furnace_operation": 24,
+      "combined": 8
+    },
+    "BOT08_CORRECTIVE_ACTIONS": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_CORRECTIVE_ACTIONS.csv",
+      "rows": 51,
+      "manufacturing_paste": 19,
+      "furnace_operation": 29,
+      "combined": 3
+    },
+    "sources_audited": 36,
+    "pdfs_downloaded": [
+      "pdfs/Kamilova_Elkem_Oxford_Segregation.pdf"
+    ]
+  },
+  "verification": "PASSED (Python csv.DictReader, strict enum checks, 100% referential integrity, SHA-256 manifest regenerated, baseline read-only untouched)"
+}

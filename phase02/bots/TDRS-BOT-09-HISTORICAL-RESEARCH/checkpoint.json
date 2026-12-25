@@ -1,0 +1,52 @@
+{
+  "bot": "TDRS-BOT-09-HISTORICAL-RESEARCH",
+  "status": "wave_2_completed",
+  "updated_at_tehran": "2026-12-25T16:57:46+03:30",
+  "stage": "wave2_quantitative_extraction_and_append_complete",
+  "counts": {
+    "wave1_sources": 40,
+    "wave2_new_sources": 4,
+    "total_historical_sources": 44,
+    "by_region": {
+      "russian_soviet": 18,
+      "eastern_european": 10,
+      "chinese": 16
+    },
+    "net_new_vs_baseline": 42,
+    "baseline_expanded": 2,
+    "http_200_verified": 41,
+    "wave1_findings": 14,
+    "wave2_new_findings": 10,
+    "total_technical_findings": 24,
+    "downloaded_verified_pdfs": 6
+  },
+  "deliverables": [
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_HISTORICAL_SOURCES.csv",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_TECHNICAL_FINDINGS.jsonl",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/BOT09_TECHNICAL_SYNTHESIS.md",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/checkpoint.json",
+    "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH/MANIFEST_SHA256.json"
+  ],
+  "history": [
+    {
+      "at": "2026-12-25T16:40:00+03:30",
+      "stage": "wave1_baseline_dedup_complete"
+    },
+    {
+      "at": "2026-12-25T16:48:00+03:30",
+      "stage": "wave1_discovery_complete"
+    },
+    {
+      "at": "2026-12-25T16:51:16+03:30",
+      "stage": "wave1_deliverables_completed"
+    },
+    {
+      "at": "2026-12-25T17:00:00+03:30",
+      "stage": "wave2_pdf_tables_extracted"
+    },
+    {
+      "at": "2026-12-25T16:57:46+03:30",
+      "stage": "wave2_quantitative_extraction_and_append_complete"
+    }
+  ]
+}
