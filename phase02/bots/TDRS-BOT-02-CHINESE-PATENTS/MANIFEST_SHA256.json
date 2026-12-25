@@ -1,0 +1,45 @@
+{
+  "generated_at_tehran": "2026-12-25 17:01:03 +03:30",
+  "files": {
+    "BOT02_CHINESE_PATENT_EXAMPLES.csv": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/BOT02_CHINESE_PATENT_EXAMPLES.csv",
+      "bytes": 804967,
+      "sha256": "7052facd109131268ba37c4c08298f52fe9a62bb67eead403f74ae08aec5d8c2"
+    },
+    "BOT02_CHINESE_PATENT_EVIDENCE.jsonl": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/BOT02_CHINESE_PATENT_EVIDENCE.jsonl",
+      "bytes": 1107954,
+      "sha256": "30d771c293ea51dc5e2510e4b8a3c33f60ef9b391dcaafe4501204648f7f70d0"
+    },
+    "checkpoint.json": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/checkpoint.json",
+      "bytes": 1293,
+      "sha256": "e3d9a8f15ab0b163ceed4581243d0372e03560da6a4175c358dd8616feaaca90"
+    },
+    "STATUS.json": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/STATUS.json",
+      "bytes": 1293,
+      "sha256": "e3d9a8f15ab0b163ceed4581243d0372e03560da6a4175c358dd8616feaaca90"
+    },
+    "01_EXISTING_59_CN_PATENTS_AUDIT.csv": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/01_EXISTING_59_CN_PATENTS_AUDIT.csv",
+      "bytes": 23183,
+      "sha256": "4f3baa11dc7463d779f187edea70f6ac95a5ab6c35222beef236cf0be0e38513"
+    },
+    "02_NEW_TARGETED_CN_PATENTS.csv": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/02_NEW_TARGETED_CN_PATENTS.csv",
+      "bytes": 9851,
+      "sha256": "8949e9dff85ba9ddb0960a4a51a481eee492f2b3e14c08802bfe48968c651b9a"
+    },
+    "04_CHINESE_TERMINOLOGY_GLOSSARY.csv": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/04_CHINESE_TERMINOLOGY_GLOSSARY.csv",
+      "bytes": 4914,
+      "sha256": "fabf959e38def39d06517248a6eba3edec2e33703d0e836dcae350cdeaf32d07"
+    },
+    "05_TECHNICAL_SYNTHESIS_CN_PATENTS.md": {
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-02-CHINESE-PATENTS/05_TECHNICAL_SYNTHESIS_CN_PATENTS.md",
+      "bytes": 6832,
+      "sha256": "6325dbdf02ba2ae680d2f2598cb55c9102db36d86c79524e12f05f339cd82660"
+    }
+  }
+}

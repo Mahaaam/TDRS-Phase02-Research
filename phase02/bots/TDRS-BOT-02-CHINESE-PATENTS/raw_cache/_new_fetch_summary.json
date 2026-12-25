@@ -1,0 +1,377 @@
+{
+  "mode": "CN105074970B",
+  "total": 28,
+  "full_text_ok": 13,
+  "with_examples": 12,
+  "with_tables": 1,
+  "items": [
+    {
+      "patent_number": "CN101255572B",
+      "http_status": 200,
+      "title_zh": "一种利用煅后无烟煤制作铝用炭阳极的方法",
+      "assignee_zh": "Aluminum Corp of China Ltd",
+      "pub_date": "2010-07-21",
+      "description_length": 1812,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3"
+      ]
+    },
+    {
+      "patent_number": "CN101608319B",
+      "http_status": 200,
+      "title_zh": "一种低收缩率阴极糊料",
+      "assignee_zh": "Aluminum Corp of China Ltd",
+      "pub_date": "2011-06-01",
+      "description_length": 1754,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN101774566B",
+      "http_status": 200,
+      "title_zh": "一种炭素电极工艺配方及炭素电极生产方法",
+      "assignee_zh": "Individual",
+      "pub_date": "2013-01-23",
+      "description_length": 5128,
+      "table_count": 8,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN101983002B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN102051060B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN102101664B",
+      "http_status": 200,
+      "title_zh": "高强高石墨质炭电极及其制备方法",
+      "assignee_zh": "HEBEI LIANGUAN CARBON ELECTRODE CO Ltd",
+      "pub_date": "2013-02-13",
+      "description_length": 4913,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6"
+      ]
+    },
+    {
+      "patent_number": "CN102355759B",
+      "http_status": 200,
+      "title_zh": "铁合金冶炼专用炭电极及其制备方法",
+      "assignee_zh": "HEBEI LIANGUAN CARBON ELECTRODE CO Ltd",
+      "pub_date": "2013-02-20",
+      "description_length": 5568,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3"
+      ]
+    },
+    {
+      "patent_number": "CN102887503B",
+      "http_status": 200,
+      "title_zh": "一种降低煤沥青含量生产炭素制品的方法",
+      "assignee_zh": "Individual",
+      "pub_date": "2014-08-13",
+      "description_length": 9915,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三",
+        "实施例四"
+      ]
+    },
+    {
+      "patent_number": "CN103249194B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN103553439B",
+      "http_status": 200,
+      "title_zh": "冷捣糊以及采用该冷捣糊填缝的阴极炭块钢棒组合结构",
+      "assignee_zh": "Zhengzhou Jingwei Technology Industry Co ltd",
+      "pub_date": "2014-11-26",
+      "description_length": 3908,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2"
+      ]
+    },
+    {
+      "patent_number": "CN103754860B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN105074970B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN105132951B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN107245346B",
+      "http_status": 200,
+      "title_zh": "一种改质沥青生产工艺",
+      "assignee_zh": "Acre Coking and Refractory Engineering Consulting Corp MCC",
+      "pub_date": "2022-12-13",
+      "description_length": 3023,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN107557813B",
+      "http_status": 200,
+      "title_zh": "一种用于电解铝阴极槽整体筑炉技术的冷捣糊料",
+      "assignee_zh": "Lanzhou University of Technology",
+      "pub_date": "2020-11-17",
+      "description_length": 4077,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN108046803B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN109824299B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN113336552B",
+      "http_status": 200,
+      "title_zh": "一种铝电解用低电阻率阳极炭块及其制备方法",
+      "assignee_zh": "Wuhan University of Science and Technology",
+      "pub_date": "2023-06-16",
+      "description_length": 7550,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6"
+      ]
+    },
+    {
+      "patent_number": "CN113737224B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN114457383B",
+      "http_status": 200,
+      "title_zh": "一种环保型铝电解槽用阴极捣固糊",
+      "assignee_zh": "Shanxi Liangyu Carbon Co ltd",
+      "pub_date": "2023-05-23",
+      "description_length": 2820,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三"
+      ]
+    },
+    {
+      "patent_number": "CN114988889B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN115011130B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN116041064B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN117263706B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN117700241B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN118619675B",
+      "http_status": 200,
+      "title_zh": "一种低成本高密度石墨化炭块及其制备工艺",
+      "assignee_zh": "Shanxi Sanjin Carbon Stock Co ltd",
+      "pub_date": "2026-05-26",
+      "description_length": 9197,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例3",
+        "对比例6",
+        "实施例1",
+        "实施例2",
+        "实施例4",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4",
+        "对比例5",
+        "对比例7",
+        "对比例8"
+      ]
+    },
+    {
+      "patent_number": "CN121135422B",
+      "http_status": 200,
+      "title_zh": "一种利用煤沥青自烧结制备高密高强炭材料的方法",
+      "assignee_zh": "Pangang Group Panzhihua Iron and Steel Research Institute Co Ltd",
+      "pub_date": "2026-11-27",
+      "description_length": 5306,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "对比例1"
+      ]
+    },
+    {
+      "patent_number": "CN122167168B",
+      "http_status": 503,
+      "title_zh": "",
+      "assignee_zh": "",
+      "pub_date": "",
+      "description_length": 0,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    }
+  ]
+}
