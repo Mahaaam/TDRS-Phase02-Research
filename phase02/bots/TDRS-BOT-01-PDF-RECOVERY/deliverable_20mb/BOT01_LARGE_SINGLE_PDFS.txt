@@ -1,0 +1,25 @@
+BOT01_LARGE_SINGLE_PDFS.txt — Single PDFs Whose Individual Compressed Size Exceeds 20 MB
+Generated: 2026-12-25T16:54:08+0330
+
+Each PDF below is preserved 100% losslessly (exact original bytes & SHA256) in a single-file ZIP
+and split into <=17 MB binary chunks (.part01, .part02) for direct chat attachment (<25 MB limit).
+
+PDF Filename : louhi.pdf
+Source Path  : /workspace/a06r2/pdf/louhi.pdf
+Pages        : 148
+Raw Size     : 47251269 bytes (45.06 MB)
+PDF SHA256   : 7eba32fecf0824cfe9a78a0daa9ca30a380236c9cae9a416b01d95da37167d11
+Full ZIP     : TDRS_PDF_LARGE_LOUHI.zip (31.39 MB, SHA256=e84aa344945d0443441ebff06beeca4e64873ed18175b6afb064300d2ce835e6)
+Reassemble   : cat TDRS_PDF_LARGE_LOUHI.zip.part01 TDRS_PDF_LARGE_LOUHI.zip.part02 > TDRS_PDF_LARGE_LOUHI.zip
+  Chunk      : TDRS_PDF_LARGE_LOUHI.zip.part01 (17.00 MB, SHA256=c043ebb64fad136821610c3ebe0d8d1f7d1d81aff0de2a0bd7e3d9b647c15578)
+  Chunk      : TDRS_PDF_LARGE_LOUHI.zip.part02 (14.39 MB, SHA256=7f4dbefc4ff504ccbe29f5a5e85441098ff69c91c9639932842433e020e2eb29)
+
+PDF Filename : skjeldestad.pdf
+Source Path  : /workspace/a06r2/pdf/skjeldestad.pdf
+Pages        : 158
+Raw Size     : 31197506 bytes (29.75 MB)
+PDF SHA256   : 0379dca278aaac113a1b69c2dab3f75fe1881be71bf4d5f8a59ae5ae07270f79
+Full ZIP     : TDRS_PDF_LARGE_SKJELDESTAD.zip (28.04 MB, SHA256=92cf63e93fd60280bb6cc05cc769326c999faa9d5b4e9b81f7f6e1ffa2a0ba7a)
+Reassemble   : cat TDRS_PDF_LARGE_SKJELDESTAD.zip.part01 TDRS_PDF_LARGE_SKJELDESTAD.zip.part02 > TDRS_PDF_LARGE_SKJELDESTAD.zip
+  Chunk      : TDRS_PDF_LARGE_SKJELDESTAD.zip.part01 (17.00 MB, SHA256=4a96e52e34b7dbcbea32bc41378227b885ca78e8b0fa9b9062684c86d7dfae71)
+  Chunk      : TDRS_PDF_LARGE_SKJELDESTAD.zip.part02 (11.04 MB, SHA256=65bd64e25a9addef3863d0fc4d082c1df92ecb6632914724e9b5adc124b791e9)
