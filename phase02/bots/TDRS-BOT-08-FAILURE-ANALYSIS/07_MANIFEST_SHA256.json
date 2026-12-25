@@ -1,0 +1,62 @@
+{
+  "bot_id": "TDRS-BOT-08-FAILURE-ANALYSIS",
+  "wave": 2,
+  "files": [
+    {
+      "file": "BOT08_FAILURE_DATABASE.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_FAILURE_DATABASE.csv",
+      "bytes": 66968,
+      "rows": 48,
+      "sha256": "1598a22aba932ab761f7d47b534d8a1279ed4915d0b40a27d3b498a01cb2356a"
+    },
+    {
+      "file": "BOT08_CORRECTIVE_ACTIONS.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/BOT08_CORRECTIVE_ACTIONS.csv",
+      "bytes": 28736,
+      "rows": 51,
+      "sha256": "68cfc20bc35ba8b46b3045b8c3c14afe68af3bc3aaecd744ae7b92960e3b9363"
+    },
+    {
+      "file": "01_FAILURE_CASES_MANUFACTURING.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/01_FAILURE_CASES_MANUFACTURING.csv",
+      "bytes": 20433,
+      "rows": 16,
+      "sha256": "58593756913e140f41ba68a246963d731a176fa69d026936378fb87b53794f4a"
+    },
+    {
+      "file": "02_FAILURE_CASES_FURNACE_OPERATION.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/02_FAILURE_CASES_FURNACE_OPERATION.csv",
+      "bytes": 32350,
+      "rows": 24,
+      "sha256": "0c8a1a4276b8e8e14f4c8984e1cb238ada6e065e853bc5e087f9520958d2dc57"
+    },
+    {
+      "file": "03_FAILURE_CASES_COUPLED_OR_AMBIGUOUS.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/03_FAILURE_CASES_COUPLED_OR_AMBIGUOUS.csv",
+      "bytes": 12184,
+      "rows": 8,
+      "sha256": "c58b43c165519457f233a9bedd5779c3b75ff7061d22a7f5ea89f10019df8cc1"
+    },
+    {
+      "file": "04_CORRECTIVE_ACTIONS.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/04_CORRECTIVE_ACTIONS.csv",
+      "bytes": 28736,
+      "rows": 51,
+      "sha256": "68cfc20bc35ba8b46b3045b8c3c14afe68af3bc3aaecd744ae7b92960e3b9363"
+    },
+    {
+      "file": "05_SOURCE_AUDIT_AND_EVIDENCE.csv",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/05_SOURCE_AUDIT_AND_EVIDENCE.csv",
+      "bytes": 13943,
+      "rows": 36,
+      "sha256": "1233c72dd27a998236c53dbb2ec8d379f47698e65744bade29f30852f4a754dc"
+    },
+    {
+      "file": "06_FAILURE_ANALYSIS_SYNTHESIS.md",
+      "path": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-08-FAILURE-ANALYSIS/06_FAILURE_ANALYSIS_SYNTHESIS.md",
+      "bytes": 20376,
+      "rows": null,
+      "sha256": "c9b27c3f4c86031ffb45775711f6c4980c0b52ea96e1f52b6641a7c688390c75"
+    }
+  ]
+}
