@@ -1,0 +1,954 @@
+{
+  "mode": "baseline",
+  "total": 59,
+  "full_text_ok": 59,
+  "with_examples": 51,
+  "with_tables": 14,
+  "items": [
+    {
+      "patent_number": "CN101325828A",
+      "http_status": 200,
+      "title_zh": "用于大型钛渣电炉的自焙电极及其生产工艺",
+      "assignee_zh": "Pangang Group Titanium Industry Co Ltd",
+      "pub_date": "",
+      "description_length": 3419,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN101674688A",
+      "http_status": 200,
+      "title_zh": "用于大型金属硅电炉的复合自焙电极及其生产工艺",
+      "assignee_zh": "Luoyang Longyu Shengyang Investment Co Ltd",
+      "pub_date": "",
+      "description_length": 7243,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN102290141A",
+      "http_status": 200,
+      "title_zh": "一种用废碳阳极生块、生产密闭糊的方法",
+      "assignee_zh": "Zunyi Huajiang Industry & Trade Co Ltd",
+      "pub_date": "",
+      "description_length": 1761,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN102726120A",
+      "http_status": 200,
+      "title_zh": "无粘合剂烃基石墨电极用电极糊料",
+      "assignee_zh": "ITALGHISA SpA",
+      "pub_date": "",
+      "description_length": 15445,
+      "table_count": 6,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6"
+      ]
+    },
+    {
+      "patent_number": "CN102951914A",
+      "http_status": 200,
+      "title_zh": "一种用工业废弃碳材料生产的电极糊及其制备方法",
+      "assignee_zh": "GUIZHOU YUPING YULONG CARBON FACTORY",
+      "pub_date": "",
+      "description_length": 1918,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三",
+        "实施例四"
+      ]
+    },
+    {
+      "patent_number": "CN102956281A",
+      "http_status": 200,
+      "title_zh": "电极糊及其制作方法",
+      "assignee_zh": "ZUNYI COUNTY PINZHENG CARBON CO Ltd",
+      "pub_date": "",
+      "description_length": 1816,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN102980388A",
+      "http_status": 200,
+      "title_zh": "贫化电炉电极软断焙烧方法",
+      "assignee_zh": "Jiangxi Copper Co Ltd",
+      "pub_date": "",
+      "description_length": 775,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN103561498B",
+      "http_status": 200,
+      "title_zh": "一种铬铁冶炼专用炭电极及其制备方法",
+      "assignee_zh": "CHONGQING EASTSTAR HIGH TEMPERATURE MATERIAL CO LTD",
+      "pub_date": "2015-07-08",
+      "description_length": 4421,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例2",
+        "实施例5",
+        "实施例6"
+      ]
+    },
+    {
+      "patent_number": "CN103796366A",
+      "http_status": 200,
+      "title_zh": "一种密闭电极糊及其制造方法",
+      "assignee_zh": "MINHE GUANGDA CARBON Co Ltd",
+      "pub_date": "",
+      "description_length": 5258,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3"
+      ]
+    },
+    {
+      "patent_number": "CN103832992A",
+      "http_status": 200,
+      "title_zh": "一种电极糊及制备方法",
+      "assignee_zh": "LIANYUNGANG JIANGLIDA MINERAL Co Ltd",
+      "pub_date": "",
+      "description_length": 1703,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2"
+      ]
+    },
+    {
+      "patent_number": "CN104211038B",
+      "http_status": 200,
+      "title_zh": "一种安全的碳素电煅炉",
+      "assignee_zh": "Ningxia Jiaxiang Automatic Control Technology Co Ltd",
+      "pub_date": "2016-05-18",
+      "description_length": 2634,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2"
+      ]
+    },
+    {
+      "patent_number": "CN1047006A",
+      "http_status": 200,
+      "title_zh": "散粒状电极糊及其制法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 1824,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二"
+      ]
+    },
+    {
+      "patent_number": "CN105390211B",
+      "http_status": 200,
+      "title_zh": "高强度电极密闭糊的生产工艺",
+      "assignee_zh": "Hunan Zhensheng Carbon Industrial Co Ltd",
+      "pub_date": "2017-02-01",
+      "description_length": 3348,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN105551560A",
+      "http_status": 200,
+      "title_zh": "冶炼领域常用电极材料及其制备方法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 5708,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN105551569B",
+      "http_status": 200,
+      "title_zh": "冶炼业用导电材料及其制备方法",
+      "assignee_zh": "Purple Fraunhofer Linings (nantong) Co Ltd",
+      "pub_date": "2018-02-09",
+      "description_length": 8010,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN105590661A",
+      "http_status": 200,
+      "title_zh": "电极糊及其制作方法",
+      "assignee_zh": "YANGGU XINMIN REFRACTORY MATERIALS Co Ltd",
+      "pub_date": "",
+      "description_length": 4120,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN105645843A",
+      "http_status": 200,
+      "title_zh": "工业用导电材料及其制备方法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 8085,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN105655003A",
+      "http_status": 200,
+      "title_zh": "一种改性电极糊及其制备方法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 5503,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1一",
+        "实施例2一",
+        "实施例3一",
+        "实施例4一",
+        "实施例5一",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN106281392B",
+      "http_status": 200,
+      "title_zh": "一种低温低压连续循环生产中温改质沥青的方法",
+      "assignee_zh": "Baowu Carbon Material Technology Co ltd",
+      "pub_date": "2019-04-12",
+      "description_length": 2384,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN107116087A",
+      "http_status": 200,
+      "title_zh": "一种自焙电极工作端断头的回收利用方法",
+      "assignee_zh": "CHUANTOU E'MEI IRON ALLOY (GROUP) Co Ltd SICHUAN",
+      "pub_date": "",
+      "description_length": 5187,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN107230510A",
+      "http_status": 200,
+      "title_zh": "一种电极密闭糊及其制备方法",
+      "assignee_zh": "Changzhou Yee Tong International Trade Co Ltd",
+      "pub_date": "",
+      "description_length": 3605,
+      "table_count": 1,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN107651961B",
+      "http_status": 200,
+      "title_zh": "一种矿热炉用高功率炭电极及其制备方法",
+      "assignee_zh": "HEBEI SHUNTIAN ELECTRODE CO Ltd",
+      "pub_date": "2019-12-10",
+      "description_length": 4736,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "对比例1",
+        "对比例2",
+        "对比例3"
+      ]
+    },
+    {
+      "patent_number": "CN107709231B",
+      "http_status": 200,
+      "title_zh": "碳质粒体的热处理装置及其方法",
+      "assignee_zh": "Nippon Electrode Co Ltd",
+      "pub_date": "2020-10-09",
+      "description_length": 8860,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "比较例1",
+        "比较例2",
+        "实施例3",
+        "比较例3",
+        "实施例4",
+        "实施例5"
+      ]
+    },
+    {
+      "patent_number": "CN108592641B",
+      "http_status": 200,
+      "title_zh": "一种预热式电煅炉",
+      "assignee_zh": "SUOTONG DEVELOPMENT Co Ltd",
+      "pub_date": "2019-09-17",
+      "description_length": 3490,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN108766664A",
+      "http_status": 200,
+      "title_zh": "一种改性炭素基电极糊的制备方法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 5964,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN109251032A",
+      "http_status": 200,
+      "title_zh": "一种高强度电极糊",
+      "assignee_zh": "Ningxia Lambo Carbon Co Ltd",
+      "pub_date": "",
+      "description_length": 4908,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三"
+      ]
+    },
+    {
+      "patent_number": "CN110430632A",
+      "http_status": 200,
+      "title_zh": "一种倾倒炉冶炼棕刚玉自焙电极及其生产工艺",
+      "assignee_zh": "Chongqing Seth Corundum Co Ltd",
+      "pub_date": "",
+      "description_length": 5520,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1"
+      ]
+    },
+    {
+      "patent_number": "CN110510929A",
+      "http_status": 200,
+      "title_zh": "高强度抗热震性能电极糊以及制备方法",
+      "assignee_zh": "Ningxia Baocarbon Co Ltd",
+      "pub_date": "",
+      "description_length": 7696,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6"
+      ]
+    },
+    {
+      "patent_number": "CN111465132B",
+      "http_status": 200,
+      "title_zh": "一种自焙电极焙烧带电极糊电阻率和最大下放量的计算方法",
+      "assignee_zh": "Ningxia Ningping Carbon Co ltd",
+      "pub_date": "2022-04-26",
+      "description_length": 5059,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN111675213B",
+      "http_status": 200,
+      "title_zh": "一种无烟煤制备石墨化碳素的方法",
+      "assignee_zh": "Huaibei Tianche Carbon Based New Material Technology Co ltd",
+      "pub_date": "2023-03-31",
+      "description_length": 7636,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "对比例1",
+        "实施例1"
+      ]
+    },
+    {
+      "patent_number": "CN111996021B",
+      "http_status": 200,
+      "title_zh": "节能环保型电煅煤生产系统",
+      "assignee_zh": "Pingluo Jinheng Carbon Co ltd",
+      "pub_date": "2021-06-15",
+      "description_length": 6895,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN112837842A",
+      "http_status": 200,
+      "title_zh": "一种电极糊及其制备方法",
+      "assignee_zh": "Shangdu Zhongjian Jinma Metallurgical Chemical Co ltd",
+      "pub_date": "",
+      "description_length": 4501,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2"
+      ]
+    },
+    {
+      "patent_number": "CN113501515A",
+      "http_status": 200,
+      "title_zh": "一种将无烟煤制造成导体材料的创新工艺",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 7543,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6",
+        "实施例7",
+        "实施例8",
+        "实施例9",
+        "实施例10",
+        "实施例11"
+      ]
+    },
+    {
+      "patent_number": "CN113658740A",
+      "http_status": 200,
+      "title_zh": "一种新型炭复合材料及电极糊的制备方法",
+      "assignee_zh": "Hunan Zhensheng Carbon Industrial Co ltd",
+      "pub_date": "",
+      "description_length": 3319,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3"
+      ]
+    },
+    {
+      "patent_number": "CN113720153B",
+      "http_status": 200,
+      "title_zh": "分段温控式炭素煅烧炉",
+      "assignee_zh": "Shizuishan Kaisheng Carbon Co ltd",
+      "pub_date": "2023-12-26",
+      "description_length": 5293,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN115334703A",
+      "http_status": 200,
+      "title_zh": "降低矿热电炉自焙电极焙烧时软硬段事故电极筒及其制备",
+      "assignee_zh": "Jilin Jien Nickel Industry Co ltd",
+      "pub_date": "",
+      "description_length": 1549,
+      "table_count": 0,
+      "has_examples": false,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN116259433A",
+      "http_status": 200,
+      "title_zh": "一种电极糊及其制备方法",
+      "assignee_zh": "Zunyi Quality Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 3925,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三"
+      ]
+    },
+    {
+      "patent_number": "CN116304492A",
+      "http_status": 200,
+      "title_zh": "一种直流矿热炉自焙电极焙烧过程中温度分布的计算方法",
+      "assignee_zh": "Northeastern University",
+      "pub_date": "",
+      "description_length": 3925,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN117843367A",
+      "http_status": 200,
+      "title_zh": "一种导电用糊料、生胚、炭块及其应用",
+      "assignee_zh": "Jinan Shengquan Group Share Holding Co Ltd",
+      "pub_date": "",
+      "description_length": 12986,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例3",
+        "对比例3",
+        "实施例1",
+        "对比例1",
+        "实施例2",
+        "对比例2",
+        "实施例4",
+        "对比例4"
+      ]
+    },
+    {
+      "patent_number": "CN118851767A",
+      "http_status": 200,
+      "title_zh": "一种用于100mva以上容量的大尺寸电极糊及其制备方法",
+      "assignee_zh": "Individual",
+      "pub_date": "",
+      "description_length": 12331,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "对比例3",
+        "对比例1",
+        "对比例2",
+        "对比例4",
+        "对比例5",
+        "对比例6",
+        "对比例7",
+        "对比例8"
+      ]
+    },
+    {
+      "patent_number": "CN119008074A",
+      "http_status": 200,
+      "title_zh": "一种电极糊及其制备方法",
+      "assignee_zh": "Spic Ningxia Energy And Aluminum Technology Engineering Co ltd",
+      "pub_date": "",
+      "description_length": 9246,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6",
+        "实施例7",
+        "实施例8",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4",
+        "对比例5"
+      ]
+    },
+    {
+      "patent_number": "CN119289692A",
+      "http_status": 200,
+      "title_zh": "一种用于矿热炉的无人值守定量加电极糊装置及使用方法",
+      "assignee_zh": "Ningxia Sen Source Heavy Equipment Co ltd",
+      "pub_date": "",
+      "description_length": 6477,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例一",
+        "实施例3",
+        "实施例二"
+      ]
+    },
+    {
+      "patent_number": "CN119570443B",
+      "http_status": 200,
+      "title_zh": "一种生物基粘结剂及电极糊及其制备方法",
+      "assignee_zh": "Eken Carbon China Co ltd",
+      "pub_date": "2025-10-17",
+      "description_length": 6248,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三",
+        "实施例四",
+        "实施例五",
+        "对比例一",
+        "对比例二",
+        "对比例三"
+      ]
+    },
+    {
+      "patent_number": "CN119774916A",
+      "http_status": 200,
+      "title_zh": "一种电极糊及其制备方法",
+      "assignee_zh": "Eken Carbon China Co ltd",
+      "pub_date": "",
+      "description_length": 4725,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3"
+      ]
+    },
+    {
+      "patent_number": "CN120483722A",
+      "http_status": 200,
+      "title_zh": "一种黄磷炉电极糊及制备方法",
+      "assignee_zh": "Zunyi Zhide Carbon Products Co ltd",
+      "pub_date": "",
+      "description_length": 6327,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三",
+        "对比例一",
+        "对比例二"
+      ]
+    },
+    {
+      "patent_number": "CN120794627A",
+      "http_status": 200,
+      "title_zh": "一种高强度电极糊、电极及其制备方法",
+      "assignee_zh": "Eken Carbon China Co ltd",
+      "pub_date": "",
+      "description_length": 8454,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "实施例三",
+        "实施例四",
+        "实施例五",
+        "对比例一",
+        "对比例二",
+        "对比例三",
+        "对比例四",
+        "对比例五",
+        "对比例六",
+        "实施例六",
+        "对比例七"
+      ]
+    },
+    {
+      "patent_number": "CN120874469A",
+      "http_status": 200,
+      "title_zh": "一种铁合金矿热炉用交流变频自焙电极焙烧状态预测方法",
+      "assignee_zh": "Northeastern University",
+      "pub_date": "",
+      "description_length": 6955,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": []
+    },
+    {
+      "patent_number": "CN120932962A",
+      "http_status": 200,
+      "title_zh": "一种抗氧化高电稳定性电极糊及其制备方法",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 14265,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4"
+      ]
+    },
+    {
+      "patent_number": "CN120965173A",
+      "http_status": 200,
+      "title_zh": "一种铁合金电极糊及制备工艺",
+      "assignee_zh": "Zunyi Zhide Carbon Products Co ltd",
+      "pub_date": "",
+      "description_length": 6293,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "实施例二",
+        "对比例一",
+        "对比例二",
+        "对比例三",
+        "对比例四",
+        "对比例五",
+        "对比例六",
+        "实施例三"
+      ]
+    },
+    {
+      "patent_number": "CN121021146A",
+      "http_status": 200,
+      "title_zh": "一种高致密耐腐蚀电极糊及其制备方法",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 11314,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "对比例1",
+        "实施例2",
+        "实施例3",
+        "对比例2",
+        "对比例3"
+      ]
+    },
+    {
+      "patent_number": "CN121609573B",
+      "http_status": 200,
+      "title_zh": "一种矿热炉用电极糊及其制备方法",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "2026-04-07",
+      "description_length": 10823,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4"
+      ]
+    },
+    {
+      "patent_number": "CN121627417B",
+      "http_status": 200,
+      "title_zh": "改性添加剂、基于改性添加剂的电极糊及其制备方法",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "2026-04-10",
+      "description_length": 7658,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "实施例4",
+        "实施例5",
+        "实施例6",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4",
+        "对比例5"
+      ]
+    },
+    {
+      "patent_number": "CN121779040A",
+      "http_status": 200,
+      "title_zh": "一种冶炼金属硅用电极糊及其制造方法",
+      "assignee_zh": "Minhe Guangda Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 6944,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例3",
+        "实施例1",
+        "实施例2"
+      ]
+    },
+    {
+      "patent_number": "CN121872753A",
+      "http_status": 200,
+      "title_zh": "一种密闭焙烧的高导电低能耗电极糊及制备工艺",
+      "assignee_zh": "Inner Mongolia Yidong Chemical Co ltd",
+      "pub_date": "",
+      "description_length": 4976,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例一",
+        "对比例一",
+        "对比例二",
+        "对比例三",
+        "对比例四"
+      ]
+    },
+    {
+      "patent_number": "CN121990827A",
+      "http_status": 200,
+      "title_zh": "一种高耐压高强度石墨增强电极糊的制备方法",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 10156,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例3",
+        "实施例1",
+        "实施例2",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4",
+        "对比例5"
+      ]
+    },
+    {
+      "patent_number": "CN122080575A",
+      "http_status": 200,
+      "title_zh": "一种高效环保的电极糊生产工艺",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 14869,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3"
+      ]
+    },
+    {
+      "patent_number": "CN122254887A",
+      "http_status": 200,
+      "title_zh": "一种圆柱型电极糊及其制备方法",
+      "assignee_zh": "Gongyi Konuo Refractory Co ltd",
+      "pub_date": "",
+      "description_length": 6738,
+      "table_count": 1,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3"
+      ]
+    },
+    {
+      "patent_number": "CN122393050B",
+      "http_status": 200,
+      "title_zh": "一种改性电极糊及其制备方法和应用",
+      "assignee_zh": "Wuhai Sunshine Carbon Co ltd",
+      "pub_date": "2026-08-21",
+      "description_length": 17245,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3",
+        "对比例1",
+        "对比例2",
+        "对比例3",
+        "对比例4"
+      ]
+    },
+    {
+      "patent_number": "CN122520465A",
+      "http_status": 200,
+      "title_zh": "一种快速焙烧的电极糊的制备工艺",
+      "assignee_zh": "Ningxia Tianbao Carbon Co ltd",
+      "pub_date": "",
+      "description_length": 3363,
+      "table_count": 0,
+      "has_examples": true,
+      "example_markers": [
+        "实施例1",
+        "实施例2",
+        "实施例3"
+      ]
+    }
+  ]
+}
