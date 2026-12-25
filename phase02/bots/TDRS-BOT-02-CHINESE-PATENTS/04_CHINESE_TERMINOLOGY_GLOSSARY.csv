@@ -1,0 +1,46 @@
+chinese_term,english_translation,category,technical_note
+电极糊,Electrode paste (Soderberg self-baking electrode paste),Product,Standard Chinese term for Soderberg paste
+密闭电极糊 / 密闭糊,Closed-furnace electrode paste,Product,"High-strength, low-volatile paste for closed SAFs"
+自焙电极,Self-baking electrode (Soderberg electrode),Product,Continuous electrode baked in-situ in SAF
+矿热炉,Submerged arc furnace (SAF),Equipment,"Used for FeSi, SiMn, FeCr, FeNi, CaC2, P4"
+铁合金,Ferroalloy,Application,"FeSi, SiMn, HCFeMn, FeCr, FeNi"
+电煅无烟煤,Electrocalcined anthracite (ECA),Aggregate,Calcined in electric calciner (~1800-2200C)
+普煅无烟煤,Gas-calcined anthracite (GCA),Aggregate,Calcined in gas/vertical shaft calciner (~1200-1350C)
+半石墨化无烟煤 / 石墨化无烟煤,Semi-graphitized / graphitized anthracite,Aggregate,High-temp treated anthracite with low resistivity
+煅后石油焦 / 煅烧石油焦,Calcined petroleum coke (CPC),Aggregate,Petroleum coke calcined at ~1300C
+沥青焦,Pitch coke,Aggregate,Coke derived from coal tar pitch coking
+针状焦,Needle coke,Aggregate,Anisotropic low-CTE premium coke
+冶金焦,Metallurgical coke (Met coke),Aggregate,Lower-cost coke; higher ash/resistivity
+残阳极 / 残极,Anode butts / electrode butts (spent carbon),Aggregate,Recycled prebaked anode or electrode carbon
+石墨碎 / 人造石墨,Graphite scrap / artificial graphite,Aggregate,"High-conductivity, high-thermal-conductivity filler"
+天然土状石墨 / 鳞片石墨,Natural amorphous graphite / flake graphite,Aggregate,Lubricating/conductive graphite additive
+炭素骨料 / 固体骨料,Carbonaceous aggregate / solid aggregate,Basis,Coarse + medium + fine dry carbon skeleton
+粉料 / 细粉,Fine powder / fines (<0.075 mm / -200 mesh),PSD,Critical for pitch matrix strength and baking density
+颗粒级配 / 粒度组成,Particle size distribution (PSD),PSD,Multi-fraction sieve grading for maximum packing density
+中温煤沥青 / 中温沥青,Medium-temperature coal tar pitch,Binder,Softening point ~75-95C (or 65-90C)
+改质煤沥青 / 改质沥青,Modified coal tar pitch,Binder,"Higher softening point, QI/TI, and coking value"
+高温煤沥青,High-temperature coal tar pitch,Binder,Softening point ~95-120C
+蒽油,Anthracene oil,Binder/Flux,Plasticizer/flux lowering pitch viscosity & softening point
+煤焦油 / 苯酚焦油,Coal tar / phenol tar,Binder/Flux,Liquid flux/co-binder
+生物基粘结剂 / 植物沥青,Bio-based binder / vegetable pitch,Binder,Low-PAH / green binder alternative
+外加,Added on top of 100% dry aggregate,Basis,Indicates dry_aggregate_100_plus_binder basis
+重量份 / 质量份,Parts by weight / mass,Basis,Indicates parts_by_weight_raw basis
+重量百分比 / 质量分数,Weight percent (wt%),Basis,Check whether sum=100% is aggregate or total paste
+干混 / 湿混 / 混捏,Dry mixing / wet mixing / kneading,Process,Core paste manufacturing steps in kneader
+拉糊成型 / 振动成型 / 压制成型,Extrusion/pulling / vibro-forming / press molding,Process,Green paste forming methods
+焙烧 / 烧结,Baking / sintering,Process,"Typically 900-1050C lab simulation (YB/T 4448, YB/T 5215)"
+电阻率,Electrical resistivity (uOhm*m),Property,Measured per GB/T 24525 or YB/T 4448
+耐压强度 / 抗压强度,Compressive strength / UCS (MPa),Property,Measured per GB/T 1431 or YB/T 4448
+抗折强度,Flexural / bending strength (MPa),Property,Important for thermal-shock & break resistance
+体积密度,Bulk density (g/cm3),Property,Measured per GB/T 24528
+显气孔率 / 气孔率,Apparent porosity / porosity (%),Property,Lower porosity -> higher strength & oxidation resistance
+流动系数 / 延伸率,Flowability coefficient (D=phi1/phi2) / elongation (%),Property,Controls paste fluidity vs segregation (target D=1.0-2.0)
+软断 / 硬断,Soft break / hard break,Failure Mode,Major Soderberg electrode failures in SAF operation
+抗偏析 / 防止偏析,Anti-segregation (preventing aggregate/binder separation),Property,Critical for closed-furnace SAF paste homogeneity
+防软断 / 防硬断,Soft-break / hard-break prevention,Failure Mode,Key Soderberg electrode reliability target
+环保型结合剂 / 低苯并芘,Eco-friendly binder / low benzo[a]pyrene (low-PAH),Binder,Reduces pitch fumes (沥青烟) and PAH emissions
+自烧结,Self-sintering (coal-tar pitch self-sintering carbon),Process,High-density carbon formation via pitch mesophase
+兰炭,Semi-coke (blue coke / low-rank coal char),Aggregate,"Low-ash, low-sulfur alternative carbon aggregate"
+冷捣糊 / 捣固糊,Cold ramming paste / tamping carbon paste,Product,Adjacent self-baking carbon paste technology
+导热系数,Thermal conductivity (W/(m*K)),Property,Governs thermal shock resistance in large SAFs
+真密度,True density (g/cm3),Property,Measures graphitization/calcination degree

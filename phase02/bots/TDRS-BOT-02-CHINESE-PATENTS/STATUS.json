@@ -1,0 +1,41 @@
+{
+  "agent": "TDRS-BOT-02-CHINESE-PATENTS",
+  "status": "WAVE2_COMPLETED",
+  "updated_at_tehran": "2026-12-25 17:01:03 +03:30",
+  "total_audited_cn_patents": 101,
+  "baseline_59_audited": 59,
+  "wave1_rows_preserved": 288,
+  "wave2_new_patents_added": 30,
+  "wave2_granted_B_count": 30,
+  "wave2_pub_year_range": "2010-2026",
+  "wave2_2018_to_2026_count": 16,
+  "wave2_theme_breakdown": {
+    "Theme_A_ECA_CPC": 12,
+    "Theme_B_Closed_Eco_AntiBreak": 9,
+    "Theme_C_PSD_ModPitch": 9
+  },
+  "wave2_rows_added": 133,
+  "wave2_worked_examples": 107,
+  "wave2_comparative_examples": 26,
+  "combined_unique_patents_extracted": 85,
+  "combined_total_rows": 421,
+  "combined_worked_examples": 298,
+  "combined_comparative_examples": 123,
+  "combined_rows_with_resistivity": 103,
+  "combined_rows_with_compressive_strength": 135,
+  "combined_rows_with_density": 126,
+  "combined_rows_with_thermal_properties": 148,
+  "combined_breakdown_by_basis_type": {
+    "total_paste_100pct": 196,
+    "parts_by_weight_raw": 138,
+    "dry_aggregate_100_plus_binder": 13,
+    "unclear_in_source": 74
+  },
+  "combined_breakdown_by_cohort": {
+    "baseline_59_priority": 20,
+    "baseline_59_verified": 124,
+    "baseline_59_fresh_full": 69,
+    "new_targeted_cn_patents": 75,
+    "wave2_new_cn_patents": 133
+  }
+}
