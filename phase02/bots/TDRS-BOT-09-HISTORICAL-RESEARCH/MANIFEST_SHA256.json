@@ -1,0 +1,58 @@
+{
+  "bot": "TDRS-BOT-09-HISTORICAL-RESEARCH",
+  "generated_at_tehran": "2026-12-25T16:57:46+03:30",
+  "output_directory": "/workspace/TDRS_PARALLEL_RESEARCH_PHASE_02/TDRS-BOT-09-HISTORICAL-RESEARCH",
+  "file_count": 10,
+  "files": [
+    {
+      "file": "BOT09_HISTORICAL_SOURCES.csv",
+      "bytes": 32041,
+      "sha256": "388c513e55fb7b97399ef97d4ff80a72f87ec59868b2bdb6f6a92d7b83d85530"
+    },
+    {
+      "file": "BOT09_TECHNICAL_FINDINGS.jsonl",
+      "bytes": 46738,
+      "sha256": "d1f77812e6b326388f460ad9de3985a9ef3841f10601517deee2acc4ca9399aa"
+    },
+    {
+      "file": "BOT09_TECHNICAL_SYNTHESIS.md",
+      "bytes": 10691,
+      "sha256": "ff22a9f3dcaf7b1b3738ba4b78c7b06f2c0414f3b7eb2d68164db67b8392960e"
+    },
+    {
+      "file": "checkpoint.json",
+      "bytes": 1715,
+      "sha256": "2a129d923008209a63db23ffc9412ae52399e4fe2f03afa534c8c9b419bf2915"
+    },
+    {
+      "file": "pdfs/DE_DNB_998637130_TOC.pdf",
+      "bytes": 401440,
+      "sha256": "6f1df700589e2f7da48f59e2936f47b778d87b67d962dbf51af363e73eadffde"
+    },
+    {
+      "file": "pdfs/PL_DE_DKG_2013_Leye_Soderberg_Electrodes.pdf",
+      "bytes": 5869540,
+      "sha256": "28a496e28bce68d9621551ef870207487f6efb9040efdd15f869ac89adc0913d"
+    },
+    {
+      "file": "pdfs/PL_IMN_Legnica_BAT_Metallurgy_R12.pdf",
+      "bytes": 696387,
+      "sha256": "7a29d52a5ba5cb6e0c56a118381ecde802b37549027fc3be7e672e7993f9be51"
+    },
+    {
+      "file": "pdfs/RU_TPU_Levashova_Carbon_Electrode_UchPos.pdf",
+      "bytes": 2386758,
+      "sha256": "d468258dfbb9bda7673c992851a269a12085efe0a49c8d4cfe79385952c45db5"
+    },
+    {
+      "file": "pdfs/UA_Paton_SEM_2004_02.pdf",
+      "bytes": 4371799,
+      "sha256": "0b3d70be2dfc146bfb3eaa382230e793c747bdc9c7d7e9bfa63dfd1f21b3e857"
+    },
+    {
+      "file": "pdfs/UA_Paton_SEM_2024_02.pdf",
+      "bytes": 1702770,
+      "sha256": "2c8b705b53fc7fa0db85de9d5be1fcd57b55fa359cae352378a01c27578f3b52"
+    }
+  ]
+}
